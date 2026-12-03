@@ -56,7 +56,8 @@ Agency $1,997 one-time: everything in Pro plus keyword research across the whole
   design for the brand; AI phone agent SETUP, then the agent is free for 7 days and $297/mo with 500
   minutes included, then 25 cents a minute, cancel any time. The phone agent must NOT read as included free with the
   one-time price. Buy button: https://buy.stripe.com/bJe4gz2cpfcy0qdbfUcMM0d
-Hosting, maintenance and updates: included while the client has the AI agent; without it $49/mo.
+Hosting, maintenance and updates: included while the client has the AI agent; without it $49/mo on Starter and Pro.
+Agency Care Plan (Dec 3 2026, Maurice): $97/mo for Agency sites without the AI agent: hosting, small text and photo changes on request, keeping city and service pages up to date, keeping the Google Business Profile current.
 Every plan card keeps a secondary "Or get a free demo first" link.
 Keep the paragraph "We do not sell page counts..." (the point: thirty good pages rather than a
   hundred thin ones). Never promise unlimited pages, 100+ pages, rankings or a number of leads.
