@@ -10,6 +10,7 @@
       <a class="btn btn--gold" href="{{ h.primary_href | default(site.cta.primary_href) }}">{{ h.primary_label | default(site.cta.primary_label) }}</a>
       <a class="btn btn--ghost" href="{{ h.secondary_href | default(site.cta.secondary_href) }}">{{ h.secondary_label | default(site.cta.secondary_label) }}</a>
     </div>
+    {% if h.promo is defined %}<a class="hero__promo" href="{{ h.promo.href }}"><span class="hero__promo-text"><strong>{{ h.promo.title }}</strong> {{ h.promo.text }}</span><span class="hero__promo-go">{{ h.promo.cta }}</span></a>{% endif %}
     {% if h.note is defined %}<p class="hero__note">{{ h.note }}</p>{% else %}<p class="hero__note">Or call <a href="tel:{{ site.business.phone_tel }}">{{ site.business.phone_display }}</a>. Our AI receptionist answers any hour and can put you through to Maurice.</p>{% endif %}
   </div>
 </section>
