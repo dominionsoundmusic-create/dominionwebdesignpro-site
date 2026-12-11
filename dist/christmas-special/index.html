@@ -619,15 +619,15 @@ body > .skiptranslate { display: none !important; }
 .site-footer .social a { border-width: 2px; }
 
 /* Christmas special page video (Dec 2026) */
-.welcome-vid{margin:0;width:100%;max-width:560px;justify-self:end}
-.welcome-vid video,.wv-play{display:block;width:100%;aspect-ratio:1/1;height:auto;border-radius:12px;border:4px solid var(--gold,#e0a526);box-shadow:0 16px 40px rgba(0,0,0,.25);background:#0b2545}
+.welcome-vid{margin:28px 0 0;width:100%;max-width:960px}
+.welcome-vid video,.wv-play{display:block;width:100%;aspect-ratio:16/9;height:auto;border-radius:12px;border:4px solid var(--gold,#e0a526);box-shadow:0 16px 40px rgba(0,0,0,.25);background:#0b2545}
 .wv-play{position:relative;padding:0;cursor:pointer;overflow:hidden}
 .wv-play img{width:100%;height:100%;object-fit:cover}
 .wv-icon{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;background:var(--gold,#e0a526);box-shadow:0 6px 20px rgba(0,0,0,.4);transition:transform .2s}
 .wv-icon::after{content:"";position:absolute;left:33px;top:24px;border-left:26px solid #0b2545;border-top:18px solid transparent;border-bottom:18px solid transparent}
 .wv-play:hover .wv-icon,.wv-play:focus-visible .wv-icon{transform:scale(1.08)}
-.welcome-vid figcaption{font-weight:700;font-size:.95rem;margin-top:10px;text-align:center}
-@media(max-width:860px){.welcome-vid{justify-self:stretch;max-width:none}}
+.welcome-vid figcaption{font-weight:700;font-size:.95rem;margin-top:10px}
+
 .xmas-bar{background:#b3261e;color:#fff;text-align:center;padding:10px var(--rail,22px);font-size:.98rem;line-height:1.4}
 .xmas-bar a{color:#fff;text-decoration:none}
 .xmas-bar a:hover .xmas-bar__go,.xmas-bar a:focus-visible .xmas-bar__go{text-decoration:underline}
@@ -1931,21 +1931,17 @@ body > .skiptranslate { display: none !important; }
 </ol></nav>
 <div class="page-content" data-content="page">
 <section class="prose">
-  <div class="split">
-    <div>
       <h2>Half price on the whole package, not a cut-down version</h2>
       <p>The Agency package is the biggest website package Dominion Web Design Pro sells. The rest of the year it is $1,997, one time. Until December 31, 2026, it is <strong>$998</strong>, one time, for exactly the same work.</p>
       <p>You can also pay <strong>half ($499) to get started</strong> and the other half when your website goes live. And if you want to see what you would be getting first, ask for a free sample website built for your business. No deposit, no contract, nothing owed if you walk away.</p>
       <p>Prefer to talk it over? Call <a href="tel:+19036367511">(903) 636-7511</a> and say you are calling about the Christmas special. The AI receptionist will put you through to Maurice.</p>
-    </div>
-    <figure class="welcome-vid">
+  <figure class="welcome-vid">
       <button type="button" class="wv-play" aria-label="Play the Christmas special video">
-        <img src="/media/christmas-special-poster.jpg" alt="Christmas special video from Dominion Web Design Pro" width="1080" height="1080" loading="lazy" decoding="async">
+        <img src="/media/christmas-special-poster.jpg" alt="Christmas special video from Dominion Web Design Pro" width="1280" height="720" loading="lazy" decoding="async">
         <span class="wv-icon" aria-hidden="true"></span>
       </button>
-      <figcaption>Watch: the Christmas special in under a minute</figcaption>
+      <figcaption>Watch: the Christmas special in under a minute (51 seconds)</figcaption>
     </figure>
-  </div>
 </section>
 
 <section class="band band--blue">
@@ -2018,7 +2014,7 @@ body > .skiptranslate { display: none !important; }
 </div>
 </section>
 
-<script>(function(){var b=document.querySelector('.wv-play');if(!b)return;b.addEventListener('click',function(){var v=document.createElement('video');v.controls=true;v.autoplay=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='auto';v.width=640;v.height=640;v.poster='/media/christmas-special-poster.jpg';v.setAttribute('aria-label','Christmas special video');var s=document.createElement('source');s.src='/media/christmas-special.mp4';s.type='video/mp4';v.appendChild(s);var t=document.createElement('track');t.kind='captions';t.srclang='en';t.label='English';t.src='/media/christmas-special.vtt';v.appendChild(t);b.parentNode.replaceChild(v,b);var p=v.play();if(p&&p.catch)p.catch(function(){})})})();</script>
+<script>(function(){var b=document.querySelector('.wv-play');if(!b)return;b.addEventListener('click',function(){var v=document.createElement('video');v.controls=true;v.autoplay=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='auto';v.width=1280;v.height=720;v.poster='/media/christmas-special-poster.jpg';v.setAttribute('aria-label','Christmas special video');var s=document.createElement('source');s.src='/media/christmas-special.mp4';s.type='video/mp4';v.appendChild(s);var t=document.createElement('track');t.kind='captions';t.srclang='en';t.label='English';t.src='/media/christmas-special.vtt';v.appendChild(t);b.parentNode.replaceChild(v,b);var p=v.play();if(p&&p.catch)p.catch(function(){})})})();</script>
 </div>
 <section class="band faq" id="common-questions" aria-labelledby="faq-title">
   <div class="col">

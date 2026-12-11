@@ -31,21 +31,17 @@ cta_title: "See your sample site first, then grab the Christmas price"
 ---
 {% block content %}
 <section class="prose">
-  <div class="split">
-    <div>
       <h2>Half price on the whole package, not a cut-down version</h2>
       <p>The Agency package is the biggest website package Dominion Web Design Pro sells. The rest of the year it is $1,997, one time. Until December 31, 2026, it is <strong>$998</strong>, one time, for exactly the same work.</p>
       <p>You can also pay <strong>half ($499) to get started</strong> and the other half when your website goes live. And if you want to see what you would be getting first, ask for a free sample website built for your business. No deposit, no contract, nothing owed if you walk away.</p>
       <p>Prefer to talk it over? Call <a href="tel:{{ site.business.phone_tel }}">{{ site.business.phone_display }}</a> and say you are calling about the Christmas special. The AI receptionist will put you through to Maurice.</p>
-    </div>
-    <figure class="welcome-vid">
+  <figure class="welcome-vid">
       <button type="button" class="wv-play" aria-label="Play the Christmas special video">
-        <img src="/media/christmas-special-poster.jpg" alt="Christmas special video from Dominion Web Design Pro" width="1080" height="1080" loading="lazy" decoding="async">
+        <img src="/media/christmas-special-poster.jpg" alt="Christmas special video from Dominion Web Design Pro" width="1280" height="720" loading="lazy" decoding="async">
         <span class="wv-icon" aria-hidden="true"></span>
       </button>
-      <figcaption>Watch: the Christmas special in under a minute</figcaption>
+      <figcaption>Watch: the Christmas special in under a minute (51 seconds)</figcaption>
     </figure>
-  </div>
 </section>
 
 <section class="band band--blue">
@@ -113,5 +109,5 @@ cta_title: "See your sample site first, then grab the Christmas price"
   {{ m.demo_box('See a sample website built for your business before you spend anything. Then decide if the Christmas price is worth it.') }}
 </section>
 
-<script>(function(){var b=document.querySelector('.wv-play');if(!b)return;b.addEventListener('click',function(){var v=document.createElement('video');v.controls=true;v.autoplay=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='auto';v.width=640;v.height=640;v.poster='/media/christmas-special-poster.jpg';v.setAttribute('aria-label','Christmas special video');var s=document.createElement('source');s.src='/media/christmas-special.mp4';s.type='video/mp4';v.appendChild(s);var t=document.createElement('track');t.kind='captions';t.srclang='en';t.label='English';t.src='/media/christmas-special.vtt';v.appendChild(t);b.parentNode.replaceChild(v,b);var p=v.play();if(p&&p.catch)p.catch(function(){})})})();</script>
+<script>(function(){var b=document.querySelector('.wv-play');if(!b)return;b.addEventListener('click',function(){var v=document.createElement('video');v.controls=true;v.autoplay=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='auto';v.width=1280;v.height=720;v.poster='/media/christmas-special-poster.jpg';v.setAttribute('aria-label','Christmas special video');var s=document.createElement('source');s.src='/media/christmas-special.mp4';s.type='video/mp4';v.appendChild(s);var t=document.createElement('track');t.kind='captions';t.srclang='en';t.label='English';t.src='/media/christmas-special.vtt';v.appendChild(t);b.parentNode.replaceChild(v,b);var p=v.play();if(p&&p.catch)p.catch(function(){})})})();</script>
 {% endblock %}
