@@ -186,10 +186,15 @@ export function analyze(page, extras = {}) {
   // (no local-business schema, phone, tap-to-call link, form or street address) AND shows a positive sign of a book or
   // teaching site (Book/Article/blog schema, or book/Bible/blog words in the title or main headline).
   // A local business with a weak site has a phone, a form or business schema, so it is still checked as before.
-  const strictLocal = [...types].filter((t) => /LocalBusiness|Store|Contractor|Plumber|Electrician|Dentist|Attorney|LegalService|Restaurant|HomeAndConstructionBusiness|HVACBusiness|AutoRepair|BeautySalon|HairSalon|NailSalon|MedicalBusiness|ProfessionalService|RealEstateAgent|PostalAddress/.test(t));
+  const strictLocal = [...types].filter((t) => /LocalBusiness|Store|Contractor|Plumber|Electrician|Dentist|Attorney|LegalService|Restaurant|HomeAndConstructionBusiness|HVACBusiness|AutoRepair|BeautySalon|HairSalon|NailSalon|MedicalBusiness|ProfessionalService|RealEstateAgent/.test(t));
+  // A publisher's mailing address (PostalAddress inside Organization) is not by itself a local business (Dec 12 2026).
   const infoTypes = [...types].filter((t) => /^(Book|Article|BlogPosting|NewsArticle|Blog|Course|ScholarlyArticle|Periodical|PodcastSeries|Chapter)$/.test(t));
   const infoWords = /\b(books?|bible|scripture|kjv|king james|devotional|novel|author|blog|sermons?|recipes?|cookbook)\b/i.test(`${title} ${h1s[0] || ""}`);
-  const nonLocal = !strictLocal.length && !phoneText && !telLink && !forms && (infoTypes.length > 0 || infoWords);
+  // An email-only sign-up form ("tell me when the next book comes out") is not a sign of a local business.
+  // Only forms that ask for a phone number or a message count as contact or quote forms here (Dec 12 2026).
+  const formBlocks = body.match(/<form\b[\s\S]*?<\/form>/gi) || [];
+  const contactForms = formBlocks.filter((f) => /<textarea\b|type\s*=\s*["']?tel\b|name\s*=\s*["']?(phone|tel|message)/i.test(f)).length;
+  const nonLocal = !strictLocal.length && !phoneText && !telLink && !contactForms && (infoTypes.length > 0 || infoWords);
   if (nonLocal) {
     add("Local business", "contact", "Phone, tap-to-call and contact form", "pass",
       "Not needed here: this looks like a book, Bible study or blog site rather than a local business (no business details, phone number, address or form), so these three checks were skipped and do not count against the grade. If it is a local business, add a phone number, a tap-to-call link and a contact form.",
