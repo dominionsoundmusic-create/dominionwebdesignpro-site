@@ -637,6 +637,9 @@ body > .skiptranslate { display: none !important; }
 .hero__promo strong{color:#fff;font-size:1.12rem}
 .hero__promo-go{background:var(--gold);color:var(--navy);font-weight:800;padding:10px 20px;border-radius:999px;white-space:nowrap}
 .hero__promo:hover .hero__promo-go,.hero__promo:focus-visible .hero__promo-go{background:#fff}
+/* homepage sample-site cards: four across on wide screens, two on tablets, one on phones */
+@media (min-width: 1101px) { .cards--four > * { flex-basis: calc((100% - 3 * 22px) / 4); } }
+.cards--four .card img { aspect-ratio: 16 / 10; }
 </style>
 <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -1873,6 +1876,7 @@ body > .skiptranslate { display: none !important; }
           </ul>
         </li>
         <li><a class="site-nav__link" href="/pricing/">Pricing</a></li>
+        <li><a class="site-nav__link" href="https://dominion-demos.netlify.app/showcase/">Sample Websites</a></li>
         <li class="has-sub">
           <a class="site-nav__link" href="/web-design/">Cities</a>
           <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-areas"><span class="sr">Show Cities menu</span></button>
@@ -1968,6 +1972,46 @@ body > .skiptranslate { display: none !important; }
 </ol>
     <p>Want the long version, including what Maurice needs from you and what happens after launch? Read <a href="/how-it-works/">how the process works</a>.</p>
   </div>
+</section>
+
+<section class="prose" id="samples" aria-labelledby="samples-h">
+  <h2 id="samples-h">See What We Can Build for You</h2>
+  <p>Maurice built ten sample websites, each in its own style, so you can see the work before you ask for anything. The businesses on them are made up; the design, the writing and the speed are the real thing. Tap a card to open the whole site, then picture your own name on it.</p>
+  <div class="cards cards--four">
+    <article class="card">
+      <picture><source type="image/webp" srcset="/images/w/images-samples-brightline-web-studio-480.webp 480w, /images/w/images-samples-brightline-web-studio-800.webp 800w, /images/w/images-samples-brightline-web-studio-1200.webp 1200w" sizes="(max-width: 700px) 100vw, 400px"><img src="/images/samples/brightline-web-studio.jpg" alt="Row of small shops along a brick downtown sidewalk, from the Brightline Web Studio sample site" width="1200" height="675" loading="lazy" decoding="async"></picture>
+      <div class="card__body">
+        <h3><a href="https://dominion-demos.netlify.app/showcase/web-design/">Brightline Web Studio</a></h3>
+        <p>Web design, Dallas. A dark, modern look with glowing violet accents and giant headlines.</p>
+        <p class="card__more" aria-hidden="true">Open this sample site</p>
+      </div>
+    </article>
+    <article class="card">
+      <picture><source type="image/webp" srcset="/images/w/images-samples-piney-ridge-auto-care-480.webp 480w, /images/w/images-samples-piney-ridge-auto-care-800.webp 800w, /images/w/images-samples-piney-ridge-auto-care-1200.webp 1200w, /images/w/images-samples-piney-ridge-auto-care-1344.webp 1344w" sizes="(max-width: 700px) 100vw, 400px"><img src="/images/samples/piney-ridge-auto-care.jpg" alt="Three-bay auto repair shop among pine trees, from the Piney Ridge Auto Care sample site" width="1344" height="768" loading="lazy" decoding="async"></picture>
+      <div class="card__body">
+        <h3><a href="https://dominion-demos.netlify.app/showcase/auto-repair/">Piney Ridge Auto Care</a></h3>
+        <p>Auto repair, Marshall. Graphite and safety amber, a repair-ticket card on the main photo and a "what's that noise?" guide.</p>
+        <p class="card__more" aria-hidden="true">Open this sample site</p>
+      </div>
+    </article>
+    <article class="card">
+      <picture><source type="image/webp" srcset="/images/w/images-samples-suds-and-snips-pet-grooming-480.webp 480w, /images/w/images-samples-suds-and-snips-pet-grooming-800.webp 800w, /images/w/images-samples-suds-and-snips-pet-grooming-1200.webp 1200w" sizes="(max-width: 700px) 100vw, 400px"><img src="/images/samples/suds-and-snips-pet-grooming.jpg" alt="Fluffy dog wrapped in a teal towel inside a grooming van, from the Suds and Snips sample site" width="1200" height="686" loading="lazy" decoding="async"></picture>
+      <div class="card__body">
+        <h3><a href="https://dominion-demos.netlify.app/showcase/pet-grooming/">Suds &amp; Snips Mobile Pet Grooming</a></h3>
+        <p>Pet grooming, Longview. Playful teal, coral and yellow with soft rounded shapes and wavy dividers.</p>
+        <p class="card__more" aria-hidden="true">Open this sample site</p>
+      </div>
+    </article>
+    <article class="card">
+      <picture><source type="image/webp" srcset="/images/w/images-samples-pineywoods-comfort-hvac-480.webp 480w, /images/w/images-samples-pineywoods-comfort-hvac-800.webp 800w, /images/w/images-samples-pineywoods-comfort-hvac-1200.webp 1200w" sizes="(max-width: 700px) 100vw, 400px"><img src="/images/samples/pineywoods-comfort-hvac.jpg" alt="Technician servicing an outdoor air conditioner beside a house, from the Pineywoods Comfort sample site" width="1200" height="525" loading="lazy" decoding="async"></picture>
+      <div class="card__body">
+        <h3><a href="https://dominion-demos.netlify.app/showcase/hvac/">Pineywoods Comfort Heating &amp; Air</a></h3>
+        <p>Heating and air, Tyler. A deep navy headline panel, the photo filling the right half and bright orange call buttons.</p>
+        <p class="card__more" aria-hidden="true">Open this sample site</p>
+      </div>
+    </article>
+  </div>
+  <p class="center"><a class="btn btn--blue" href="https://dominion-demos.netlify.app/showcase/">See all ten sample websites</a></p>
 </section>
 
 <section class="prose" id="services">

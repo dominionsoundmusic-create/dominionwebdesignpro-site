@@ -136,6 +136,10 @@
    "href": "/pricing/"
   },
   {
+   "label": "Sample Websites",
+   "href": "https://dominion-demos.netlify.app/showcase/"
+  },
+  {
    "label": "Cities",
    "menu": "areas",
    "href": "/web-design/"
