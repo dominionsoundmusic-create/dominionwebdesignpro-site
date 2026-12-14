@@ -29,6 +29,7 @@ const FORM_LABELS = {
   "homepage-contact": "Contact form",
   "site-check": "Free Site Check",
   "client-intake": "Client intake form",
+  "premium-demo": "Free sample website request",
   "free-ac-guide": "Free AC guide download",
   "austin-free-ac-guide": "Free AC guide download",
   "houston-hail-checklist": "Hail checklist download",
@@ -76,6 +77,12 @@ export function buildLead(payload) {
     const pkg = pick(data, ["Package"]);
     const biz = pick(data, ["Business name"]);
     note = [biz, pkg && `package ${pkg}`].filter(Boolean).join(", ") || note;
+  }
+  if (formName === "premium-demo") {
+    const biz = pick(data, ["business"]);
+    const kind = pick(data, ["businessType"]);
+    const st = pick(data, ["state"]);
+    note = [biz, kind, [where, st].filter(Boolean).join(", ")].filter(Boolean).join(", ") + ". Premium sample builder will pick this up.";
   }
   const needs = [need, where && `in ${where}`].filter(Boolean).join(" ");
   let message = [needs, note].filter(Boolean).join(". ");
