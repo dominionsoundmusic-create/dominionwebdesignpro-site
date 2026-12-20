@@ -395,6 +395,8 @@ class Builder:
             "telephone": b["phone_tel"],
             "email": b["email"],
             "description": b["description"],
+            "slogan": b.get("positioning", b["description"]),
+            "knowsAbout": b.get("knows_about", []),
             "founder": {"@type": "Person", "name": b["owner"]},
             "address": {"@type": "PostalAddress", "streetAddress": b["street"], "addressLocality": b["city"],
                         "addressRegion": b["region"], "postalCode": b["postal"], "addressCountry": "US"},
@@ -427,6 +429,8 @@ class Builder:
             "primaryImageOfPage": {"@type": "ImageObject", "url": image},
             "inLanguage": "en-US",
         }
+        if page.get("modified"):
+            webpage["dateModified"] = str(page["modified"])
         if page.get("type") == "contact":
             webpage["@type"] = "ContactPage"
         if page.get("type") == "about":
@@ -535,6 +539,7 @@ class Builder:
             dest.write_text(color_breaks(html_out))
         self.write_sitemap(pages)
         self.write_robots()
+        self.write_llms(pages)
         if self.write_docs:
             self.write_image_list()
         print(f"Built {len(pages) - len(failed)} pages into {self.out}")
@@ -558,11 +563,44 @@ class Builder:
                 dates[p["url"]] = str(p.get("modified") or p.get("published") or BUILD_DATE)
             elif p["url"] == "/blog/":
                 dates[p["url"]] = newest
+            elif p.get("modified"):
+                dates[p["url"]] = str(p["modified"])
         locs = [p["url"] for p in urls] + self.site.get("tool_sitemap", [])
         for u in sorted(locs, key=lambda u: (u != "/", u)):
             lines.append(f"  <url><loc>{origin}{u}</loc><lastmod>{dates.get(u, BUILD_DATE)}</lastmod></url>")
         lines.append("</urlset>")
         (self.out / "sitemap.xml").write_text("\n".join(lines) + "\n")
+
+    def write_llms(self, pages):
+        """llms.txt: the site's main facts in one plain file for AI search tools (Dominion Playbook step 16)."""
+        site, b = self.site, self.site["business"]
+        o = b["origin"]
+        idx = {p["url"]: p for p in pages}
+        L = [f"# {b['name']}", "", f"> {b.get('positioning', b['description'])}", ""]
+        L += [f"{b['name']} is a d/b/a of {b['legal_name']}, owned by {b['owner']}, based in Big Sandy, Texas. "
+              "Websites are built remotely for businesses anywhere in the United States. "
+              f"Phone {b['phone_display']} (an AI receptionist answers any hour and can transfer callers to {b['owner']}). "
+              f"Email {b['email']}.", ""]
+        L += ["## Prices (one time)", ""]
+        for pl in site["pricing"]["plans"]:
+            L.append(f"- {pl['name']}, {pl['price']}: {pl['summary']}")
+        L += ["- Free demo: see a sample website built for your business before paying anything.", ""]
+        def sect(title, items):
+            out = [f"## {title}", ""]
+            for it in items:
+                pg = idx.get(it["url"]) or {}
+                desc = it.get("summary") or pg.get("description", "")
+                out.append(f"- [{it.get('name') or pg.get('h1')}]({o}{it['url']}): {desc}")
+            return out + [""]
+        L += sect("Services", site["services"])
+        L += sect("Guides", [g for g in site["guides"]])
+        core = [u for u in ("/pricing/", "/how-it-works/", "/about.html", "/faq/", "/service-areas.html", "/contact/", "/demo.html") if u in idx or u == "/demo.html"]
+        L += ["## Key pages", ""]
+        for u in core:
+            pg = idx.get(u, {})
+            L.append(f"- [{pg.get('h1', 'Free website demo')}]({o}{u})")
+        L += ["", "## Optional", "", f"- [Every town page]({o}/service-areas.html)", f"- [Sitemap]({o}/sitemap.xml)", ""]
+        (self.out / "llms.txt").write_text("\n".join(L))
 
     def write_robots(self):
         origin = self.site["business"]["origin"]

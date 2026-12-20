@@ -646,6 +646,17 @@ body > .skiptranslate { display: none !important; }
 /* homepage sample-site cards: four across on wide screens, two on tablets, one on phones */
 @media (min-width: 1101px) { .cards--four > * { flex-basis: calc((100% - 3 * 22px) / 4); } }
 .cards--four .card img { aspect-ratio: 16 / 10; }
+
+/* Listen to this page (read aloud) */
+.listen-btn{position:fixed;left:16px;bottom:16px;z-index:60;display:inline-flex;align-items:center;gap:8px;background:var(--blue,#2563EB);color:#fff;border:2px solid var(--gold,#F5A623);border-radius:999px;padding:10px 16px;font:700 .95rem/1 var(--font);cursor:pointer;box-shadow:0 6px 18px rgba(10,15,26,.28);min-height:44px}
+.listen-btn:hover{background:var(--blue-dark,#1D4ED8)}
+.listen-btn:focus-visible{outline:3px solid var(--gold,#F5A623);outline-offset:3px}
+.listen-btn[aria-pressed="true"]{background:#0A0F1A}
+.listen-btn[hidden]{display:none}
+@media (max-width:560px){.listen-btn{left:10px;bottom:10px;padding:0;width:48px;height:48px;justify-content:center}.listen-btn__label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
+@media print{.listen-btn{display:none}}
+.promo-ended{background:#0A0F1A;color:#fff;padding:14px var(--rail,22px);margin:0;font-size:1.02rem}
+.promo-ended a{color:var(--gold,#F5A623)}
 </style>
 <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -661,6 +672,15 @@ body > .skiptranslate { display: none !important; }
    "telephone": "+19036367511",
    "email": "maurice@dominionwebdesignpro.com",
    "description": "Hand-written websites for local businesses, built by Maurice Johnson in Big Sandy, East Texas, and delivered remotely nationwide. See a free demo of your site before you pay.",
+   "slogan": "Hand-written websites for local businesses, every page written for the business and its town by Maurice Johnson in East Texas, with a free demo of your own site before you pay.",
+   "knowsAbout": [
+    "Small business website design",
+    "Contractor website design",
+    "Local SEO",
+    "City and service-area pages",
+    "Google Business Profile setup",
+    "Website cost for small businesses"
+   ],
    "founder": {
     "@type": "Person",
     "name": "Maurice Johnson"
@@ -1961,7 +1981,7 @@ body > .skiptranslate { display: none !important; }
     </div>
   </div>
 </header>
-<div class="xmas-bar" role="note"><a href="/christmas-special/"><strong>Christmas special:</strong> the Agency website package is half price, $998 instead of $1,997, through December 31. <span class="xmas-bar__go">See the deal</span></a></div><div id="google_translate_element" hidden></div><main id="main">
+<div class="xmas-bar" role="note" data-ends="2027-01-01T06:00:00Z"><a href="/christmas-special/"><strong>Christmas special:</strong> the Agency website package is half price, $998 instead of $1,997, through December 31. <span class="xmas-bar__go">See the deal</span></a></div><div id="google_translate_element" hidden></div><main id="main">
 <section class="hero hero--full">
 <picture><source type="image/webp" srcset="/images/w/images-heroes-contact-hero-480.webp 480w, /images/w/images-heroes-contact-hero-800.webp 800w, /images/w/images-heroes-contact-hero-1200.webp 1200w, /images/w/images-heroes-contact-hero-1600.webp 1600w, /images/w/images-heroes-contact-hero-1920.webp 1920w" sizes="100vw"><img src="/images/heroes/contact-hero.jpg" alt="Shop owner at a counter talking on a phone and writing in a notebook, shelves of stocked products beside him" width="1920" height="1080" class="hero__img" loading="eager" fetchpriority="high" decoding="async" style="object-position:65% 50%"></picture>  <div class="hero__fade" aria-hidden="true"></div>
   <div class="hero__inner">
@@ -2147,7 +2167,9 @@ body > .skiptranslate { display: none !important; }
   <div class="site-footer__bottom">
     <p>© 2026 Dominion Web Design Pro, a d/b/a of Dominion Digital Group. All rights reserved. <span class="dot" aria-hidden="true">·</span> Big Sandy, Texas</p>
   </div>
-</footer><script src="/js/site.js" defer></script>
+</footer><button type="button" class="listen-btn" data-listen hidden aria-pressed="false"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg><span class="listen-btn__label">Listen to this page</span></button>
+<script src="/js/site.js" defer></script>
+<script src="/js/listen.js" defer></script>
 <script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6adfe3a6388cb81c6690474d" data-source="WEB_USER"></script>
 </body>
 </html>

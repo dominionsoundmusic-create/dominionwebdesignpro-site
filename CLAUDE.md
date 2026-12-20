@@ -1,5 +1,7 @@
 # Dominion Web Design Pro (dominionwebdesignpro.com): PLAYBOOK 2.0 REBUILD. INSTRUCTIONS FOR CLAUDE CODE
 
+> Dec 19 2026: the standard for this site is now the Dominion Playbook (DOMINION-PLAYBOOK.md), with each run logged in docs/dominion-playbook-run.md. The Playbook 2.0 notes below describe the October rebuild.
+
 You are rebuilding Maurice Johnson's own web design website by running Dominic & Dalton's Website
 Builder Prompt Playbook 2.0 (PLAYBOOK.md), Prompts 1 to 20, in full. This is his money site: the
 place prospects land after his outreach. Quality over speed.

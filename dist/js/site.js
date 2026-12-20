@@ -1,5 +1,18 @@
 /* Dominion Web Design Pro: header menu, submenus and the branded EN/ES toggle (Google Translate, same cookie as the live site).
    The site works without this file; it only adds menu toggles and translation. */
+/* Time-limited promos: anything marked data-ends hides itself after that moment, and anything
+   marked data-starts (for example an "offer ended" note) shows itself from that moment. */
+(function () {
+  var now = Date.now();
+  document.querySelectorAll("[data-ends]").forEach(function (el) {
+    var t = Date.parse(el.getAttribute("data-ends"));
+    if (!isNaN(t) && now >= t) { el.hidden = true; el.style.display = "none"; }
+  });
+  document.querySelectorAll("[data-starts]").forEach(function (el) {
+    var t = Date.parse(el.getAttribute("data-starts"));
+    if (!isNaN(t) && now >= t) { el.hidden = false; }
+  });
+})();
 (function () {
   "use strict";
   var header = document.querySelector(".site-header");

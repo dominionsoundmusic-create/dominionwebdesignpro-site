@@ -29,7 +29,7 @@ MARK = "dwdp:handwritten 2026-10-12"
 QUOTE = "I believe the unbelievable, I receive the impossible, because it's doable."
 GA = "G-3MZXMC1JKS"
 TOOL_PAGES = {"/demo.html", "/demo-generator.html", "/site-check/", "/compare/", "/tools/", "/intake/", "/intake/thanks/",
-              "/contact/thanks/"}
+              "/contact/thanks/", "/demo-thanks.html"}
 NO_FAQ = {"/404.html", "/privacy-policy.html", "/terms.html"}
 
 BANNED = [
@@ -188,6 +188,9 @@ def main():
             err("John 3:16 or the Duplantis quote missing")
         if url in TOOL_PAGES:
             continue
+        # Dominion Playbook: every built page carries the Listen to this page button and its script
+        if "data-listen" not in raw or "/js/listen.js" not in raw:
+            err("Listen to this page button missing")
 
         # hard copy rules (visible text + title + meta + alt text)
         alts = " ".join(i.get("alt") or "" for i in p.imgs)
@@ -353,6 +356,9 @@ def main():
     errors = list(dict.fromkeys(errors))
     for w in warnings:
         print("WARN ", w)
+    llms = dist / "llms.txt"
+    if not llms.exists() or "## Prices" not in llms.read_text():
+        errors.append("/llms.txt: missing or has no prices section")
     for e in errors:
         print("ERROR", e)
     print(f"\n{checked} pages checked, {len(errors)} errors, {len(warnings)} warnings")
