@@ -29,7 +29,7 @@ MARK = "dwdp:handwritten 2026-10-12"
 QUOTE = "I believe the unbelievable, I receive the impossible, because it's doable."
 GA = "G-3MZXMC1JKS"
 TOOL_PAGES = {"/demo.html", "/demo-generator.html", "/site-check/", "/compare/", "/tools/", "/intake/", "/intake/thanks/",
-              "/contact/thanks/", "/demo-thanks.html"}
+              "/contact/thanks/", "/payment-plan/thanks/", "/demo-thanks.html"}
 NO_FAQ = {"/404.html", "/privacy-policy.html", "/terms.html"}
 
 BANNED = [

@@ -79,7 +79,10 @@
     {% for f in p.features %}<li{% if f.endswith('plus:') %} class="plan__plus"{% endif %}>{{ f }}</li>{% endfor %}
     </ul>
     <div class="plan__actions">
-      <a class="btn {{ 'btn--gold' if p.popular else 'btn--blue' }} btn--block" href="{{ p.stripe }}" rel="noopener">Buy {{ p.name }}, {{ p.price }}</a>
+      {% if p.pay_options %}<p class="plan__pay-title">Three ways to pay</p>{% endif %}
+      <a class="btn {{ 'btn--gold' if p.popular else 'btn--blue' }} btn--block" href="{{ p.stripe }}" rel="noopener">{% if p.pay_options %}Pay in full, {{ p.price }}{% else %}Buy {{ p.name }}, {{ p.price }}{% endif %}</a>
+      {% for o in p.pay_options or [] %}<a class="btn btn--outline btn--block plan__pay" href="{{ o.href }}" rel="noopener">{{ o.label }}<span>{{ o.detail }}</span></a>
+      {% endfor %}{% if p.pay_note %}<p class="plan__pay-note">{{ p.pay_note }}</p>{% endif %}
       <a class="plan__demo" href="{{ site.cta.primary_href }}">Or get a free demo first</a>
     </div>
   </article>

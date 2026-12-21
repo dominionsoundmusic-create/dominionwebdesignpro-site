@@ -556,6 +556,11 @@ body > .skiptranslate { display: none !important; }
 .plan__list li.plan__plus::before { content: none; }
 .plan__actions { margin-top: auto; display: grid; gap: 12px; text-align: center; }
 .plan__demo { font-weight: 700; color: var(--link); }
+.plan__pay-title { margin: 0; font-weight: 800; color: var(--navy); font-size: 1.05rem; }
+.plan__pay { flex-direction: column; gap: 2px; line-height: 1.25; border-width: 2px; color: var(--navy); }
+.plan__pay span { font-weight: 600; font-size: .9rem; color: inherit; }
+.plan__pay:hover span { color: var(--white); }
+.plan__pay-note { margin: 0; font-size: .9rem; color: #334155; text-align: left; background: #eaf1fb; border-left: 4px solid var(--blue); padding: 10px 12px; border-radius: 6px; }
 .plans__note { color: var(--muted); font-size: .97rem; }
 :is(.band--blue, .band--gold) .plans__note { color: inherit; }
 :is(.band--blue, .band--gold) .plan :is(h2, h3, p, li) { color: var(--ink); }

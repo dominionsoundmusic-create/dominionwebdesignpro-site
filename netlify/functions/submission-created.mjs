@@ -30,6 +30,7 @@ const FORM_LABELS = {
   "site-check": "Free Site Check",
   "client-intake": "Client intake form",
   "premium-demo": "Free sample website request",
+  "payment-plan": "Payment plan sign-up",
   "free-ac-guide": "Free AC guide download",
   "austin-free-ac-guide": "Free AC guide download",
   "houston-hail-checklist": "Hail checklist download",
@@ -72,6 +73,11 @@ export function buildLead(payload) {
     const site = pick(data, ["website"]);
     const grade = pick(data, ["grade"]);
     note = [site && `Checked ${site}`, grade && `grade ${grade}`].filter(Boolean).join(", ") || note;
+  }
+  if (formName === "payment-plan") {
+    const biz = pick(data, ["business"]);
+    const plan = pick(data, ["plan"]);
+    note = [biz, plan && `plan ${plan}`, note].filter(Boolean).join(", ");
   }
   if (formName === "client-intake") {
     const pkg = pick(data, ["Package"]);

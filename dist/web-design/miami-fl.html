@@ -557,6 +557,11 @@ body > .skiptranslate { display: none !important; }
 .plan__list li.plan__plus::before { content: none; }
 .plan__actions { margin-top: auto; display: grid; gap: 12px; text-align: center; }
 .plan__demo { font-weight: 700; color: var(--link); }
+.plan__pay-title { margin: 0; font-weight: 800; color: var(--navy); font-size: 1.05rem; }
+.plan__pay { flex-direction: column; gap: 2px; line-height: 1.25; border-width: 2px; color: var(--navy); }
+.plan__pay span { font-weight: 600; font-size: .9rem; color: inherit; }
+.plan__pay:hover span { color: var(--white); }
+.plan__pay-note { margin: 0; font-size: .9rem; color: #334155; text-align: left; background: #eaf1fb; border-left: 4px solid var(--blue); padding: 10px 12px; border-radius: 6px; }
 .plans__note { color: var(--muted); font-size: .97rem; }
 :is(.band--blue, .band--gold) .plans__note { color: inherit; }
 :is(.band--blue, .band--gold) .plan :is(h2, h3, p, li) { color: var(--ink); }
@@ -2133,8 +2138,10 @@ body > .skiptranslate { display: none !important; }
     <ul class="plan__list">
 <li class="plan__plus">Everything in Pro, plus:</li><li>Keyword research across your whole service area first</li><li>A hand-written page for every town-and-service combination the research says is worth having, usually 30 to 60 pages</li><li>Pages delivered in waves, the first ones live inside about a week</li><li>Custom design for your brand</li><li>AI phone agent setup. The agent itself is free for 7 days, then $297/mo with 500 minutes included and 25 cents a minute after that, cancel any time (not part of the one-time price)</li>    </ul>
     <div class="plan__actions">
-      <a class="btn btn--blue btn--block" href="https://buy.stripe.com/bJe4gz2cpfcy0qdbfUcMM0d" rel="noopener">Buy Agency, $1,997</a>
-      <a class="plan__demo" href="/demo.html">Or get a free demo first</a>
+<p class="plan__pay-title">Three ways to pay</p>      <a class="btn btn--blue btn--block" href="https://buy.stripe.com/bJe4gz2cpfcy0qdbfUcMM0d" rel="noopener">Pay in full, $1,997</a>
+<a class="btn btn--outline btn--block plan__pay" href="https://buy.stripe.com/4gMaEX8ANd4q0qd6ZEcMM0e" rel="noopener">Pay half now<span>$999 today, $998 when your site goes live</span></a>
+<a class="btn btn--outline btn--block plan__pay" href="/payment-plan/#plan-form" rel="noopener">Start with $200<span>$200 today, then $449.25 a month for 4 months</span></a>
+<p class="plan__pay-note">No interest and no credit check on either plan. On the $200 plan your card is charged once a month and stops by itself after the last payment; the site stays on our hosting until it is paid off, then it is yours outright. At checkout you can also pick Klarna, which lets you pay Klarna over time while the package is paid in full.</p>      <a class="plan__demo" href="/demo.html">Or get a free demo first</a>
     </div>
   </article>
 </div>
