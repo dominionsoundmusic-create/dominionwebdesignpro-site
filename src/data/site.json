@@ -47,6 +47,11 @@
         "term": "one-time",
         "summary": "For a business that needs a clean, working website and nothing complicated.",
         "stripe": "https://buy.stripe.com/bJecN59ERe8u6OB4RwcMM0b",
+        "pay_options": [
+          {"label": "Pay half now", "detail": "$249 today, $248 when your site goes live", "href": "https://buy.stripe.com/6oUfZhcR3fcygpbabQcMM0g"},
+          {"label": "Start with $200", "detail": "$200 today, then $74.25 a month for 4 months", "href": "/payment-plan/#plan-form"}
+        ],
+        "pay_note": "No interest and no credit check on either plan. On the $200 plan your card is charged once a month and stops by itself after the last payment; the site stays on our hosting until it is paid off, then it is yours outright. At checkout you can also pick Klarna, which lets you pay Klarna over time while the package is paid in full.",
         "features": [
           "5-page website: home, services, about, contact and service area",
           "Every page written for your business by hand, never filled into a template",
@@ -69,6 +74,11 @@
         "popular": true,
         "summary": "For a business that wants the website to bring in calls from more than one town.",
         "stripe": "https://buy.stripe.com/eVq8wP9ERc0m1uh3NscMM0c",
+        "pay_options": [
+          {"label": "Pay half now", "detail": "$499 today, $498 when your site goes live", "href": "https://buy.stripe.com/6oU3cv9ER0hE2yl3NscMM0f"},
+          {"label": "Start with $200", "detail": "$200 today, then $199.25 a month for 4 months", "href": "/payment-plan/#plan-form"}
+        ],
+        "pay_note": "No interest and no credit check on either plan. On the $200 plan your card is charged once a month and stops by itself after the last payment; the site stays on our hosting until it is paid off, then it is yours outright. At checkout you can also pick Klarna, which lets you pay Klarna over time while the package is paid in full.",
         "features": [
           "Everything in Starter, plus:",
           "10-page website with a photo gallery",
