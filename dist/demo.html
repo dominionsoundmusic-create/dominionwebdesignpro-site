@@ -109,6 +109,24 @@ footer{border-top:1px solid var(--dark3);color:var(--muted);text-align:center;pa
 
 @media(max-width:640px){.row,.svcgrid{grid-template-columns:1fr}.frame{height:70vh;min-height:460px}.preview-wide{width:100%;margin-left:0;margin-right:0}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* Photo uploads: solid blue buttons with clear labels, never light controls on white */
+.uploads{margin:4px 0 16px}
+.upgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:900px){.upgrid{grid-template-columns:1fr}}
+.up{background:var(--dark);border:1.5px solid var(--dark3);border-radius:12px;padding:16px}
+.up h3{font-size:.98em;margin-bottom:4px}
+.up p{font-size:.82em;color:var(--muted);margin-bottom:12px}
+.sr-file{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;clip:rect(0 0 0 0)}
+.btn-up{background:var(--blue);color:#fff;width:100%;padding:13px 16px;font-size:.95em;text-transform:none;letter-spacing:0;margin:0}
+.btn-up:hover{background:var(--blue-dark)}
+.sr-file:focus-visible+.btn-up{outline:3px solid var(--gold);outline-offset:2px}
+.thumbs{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.thumb{position:relative;width:76px;height:76px;border-radius:8px;overflow:hidden;border:2px solid var(--blue);background:var(--dark3)}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb.logo img{object-fit:contain;background:#fff}
+.thumb span{display:grid;place-items:center;height:100%;font-size:.7em;color:var(--muted);text-align:center;padding:4px}
+.thumb button{position:absolute;top:3px;right:3px;width:24px;height:24px;border-radius:50%;border:0;background:#EF4444;color:#fff;font-weight:800;line-height:24px;padding:0;cursor:pointer}
+.upnote{font-size:.82em;color:var(--gold);margin-top:8px;min-height:1em}
 .when{margin-top:14px;color:var(--text);font-size:1.02em}.when strong{color:var(--gold)}.opt{text-transform:none;letter-spacing:0}.hp{position:absolute;left:-9999px}.consent{font-size:.8em;color:var(--muted);margin:4px 0 14px}.status a{color:var(--gold)}
 </style>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg"><script async src="https://www.googletagmanager.com/gtag/js?id=G-3MZXMC1JKS"></script>
@@ -135,7 +153,7 @@ footer{border-top:1px solid var(--dark3);color:var(--muted);text-align:center;pa
   <p class="when"><strong>Your sample will be ready in about an hour or two.</strong> We will text or email you the link. Requests sent at night or on the weekend are built the next morning.</p>
 
   <div class="card" id="formCard">
-    <form id="demoForm" name="premium-demo" method="POST" action="/demo-thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+    <form id="demoForm" name="premium-demo" method="POST" action="/demo-thanks.html" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field">
       <input type="hidden" name="form-name" value="premium-demo">
       <p class="hp"><label>Leave this empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
       <div class="row">
@@ -193,6 +211,39 @@ footer{border-top:1px solid var(--dark3);color:var(--muted);text-align:center;pa
         <input id="links" name="links" type="text" maxlength="300" placeholder="facebook.com/yourbusiness">
         <p class="hint">This helps us use your real photos and details instead of stand-ins.</p>
       </div>
+      <fieldset class="uploads">
+        <legend>Your photos <span class="opt">(optional)</span></legend>
+        <p class="hint" style="margin:0 0 12px">Your own photos make the sample look like your business. Pictures straight from your phone are fine; we shrink them for you. Please send only photos you took or have permission to use.</p>
+        <div class="upgrid">
+          <div class="up">
+            <h3>Your logo</h3>
+            <p>If you have one. No logo? We will design one for you.</p>
+            <input class="sr-file" id="upLogo" name="logo" type="file" accept="image/*">
+            <label class="btn btn-up" for="upLogo">Upload logo</label>
+            <div class="thumbs" id="thLogo"></div>
+          </div>
+          <div class="up">
+            <h3>Main photo</h3>
+            <p>The big picture at the top of your site. Your work, your truck, your shop or your team.</p>
+            <input class="sr-file" id="upHero" name="photo_hero" type="file" accept="image/*">
+            <label class="btn btn-up" for="upHero">Upload main photo</label>
+            <div class="thumbs" id="thHero"></div>
+          </div>
+          <div class="up">
+            <h3>More photos</h3>
+            <p>Up to 4 more for your services and gallery.</p>
+            <input class="sr-file" id="upMore" type="file" accept="image/*" multiple>
+            <label class="btn btn-up" for="upMore">Add more photos</label>
+            <div class="thumbs" id="thMore"></div>
+          </div>
+        </div>
+        <p class="upnote" id="upNote" aria-live="polite"></p>
+        <!-- Registers the four extra photo fields with Netlify Forms. The script fills them from "More photos". -->
+        <div hidden>
+          <input type="file" name="photo_1" accept="image/*"><input type="file" name="photo_2" accept="image/*">
+          <input type="file" name="photo_3" accept="image/*"><input type="file" name="photo_4" accept="image/*">
+        </div>
+      </fieldset>
       <div class="field">
         <label for="message">Anything specific? <span class="opt">(optional)</span></label>
         <textarea id="message" name="message" placeholder="We do emergency service 24/7 and we've been family owned since 1998."></textarea>
@@ -219,22 +270,159 @@ footer{border-top:1px solid var(--dark3);color:var(--muted);text-align:center;pa
   "use strict";
   var form = document.getElementById("demoForm");
   if (!form) return;
+
+  /* ---- Photo uploads ----
+     Netlify Forms takes one file per field and limits the size of one submission,
+     and phone photos are big. So every photo is shrunk in the browser before it is
+     sent: photos to 1920px on the long side as JPEG, the logo to 1200px (PNG keeps
+     its see-through background). If the total is still too big, photos are shrunk
+     again, smaller, until it fits. */
+  var MAX_MORE = 4, BUDGET = 7 * 1024 * 1024;
+  var picks = { logo: null, hero: null, more: [] };
+  var note = document.getElementById("upNote");
+  function say(t) { note.textContent = t || ""; }
+  function isImage(f) { return f && (/^image\//.test(f.type) || /\.(heic|heif|jpe?g|png|webp|gif)$/i.test(f.name)); }
+
+  function thumb(box, file, kind, onRemove) {
+    var d = document.createElement("div");
+    d.className = "thumb" + (kind === "logo" ? " logo" : "");
+    var url = URL.createObjectURL(file);
+    var img = new Image();
+    img.alt = "";
+    img.onerror = function () { d.removeChild(img); var s = document.createElement("span"); s.textContent = "Photo added"; d.insertBefore(s, d.firstChild); };
+    img.src = url;
+    d.appendChild(img);
+    var x = document.createElement("button");
+    x.type = "button"; x.textContent = "\u00d7"; x.setAttribute("aria-label", "Remove this photo");
+    x.addEventListener("click", function () { URL.revokeObjectURL(url); d.remove(); onRemove(); });
+    d.appendChild(x);
+    box.appendChild(d);
+  }
+
+  function single(inputId, boxId, key, kind) {
+    var input = document.getElementById(inputId), box = document.getElementById(boxId);
+    input.addEventListener("change", function () {
+      var f = input.files && input.files[0];
+      input.value = "";
+      if (!f) return;
+      if (!isImage(f)) { say("That file is not a photo. Please pick a picture."); return; }
+      box.innerHTML = ""; picks[key] = f; say("");
+      thumb(box, f, kind, function () { picks[key] = null; });
+    });
+  }
+  single("upLogo", "thLogo", "logo", "logo");
+  single("upHero", "thHero", "hero", "photo");
+
+  var moreIn = document.getElementById("upMore"), moreBox = document.getElementById("thMore");
+  moreIn.addEventListener("change", function () {
+    var files = Array.prototype.slice.call(moreIn.files || []);
+    moreIn.value = "";
+    var skipped = 0;
+    files.forEach(function (f) {
+      if (!isImage(f)) { skipped++; return; }
+      if (picks.more.length >= MAX_MORE) { skipped++; return; }
+      picks.more.push(f);
+      thumb(moreBox, f, "photo", function () { picks.more.splice(picks.more.indexOf(f), 1); });
+    });
+    say(skipped ? "You can add up to " + MAX_MORE + " more photos. Some were left out." : "");
+  });
+
+  function loadImage(file) {
+    if (window.createImageBitmap) {
+      return createImageBitmap(file, { imageOrientation: "from-image" }).catch(function () { return viaImg(file); });
+    }
+    return viaImg(file);
+  }
+  function viaImg(file) {
+    return new Promise(function (res, rej) {
+      var u = URL.createObjectURL(file), im = new Image();
+      im.onload = function () { res(im); };
+      im.onerror = function () { URL.revokeObjectURL(u); rej(new Error("decode")); };
+      im.src = u;
+    });
+  }
+  function baseName(f, ext) { return (f.name || "photo").replace(/\.[^.]+$/, "").replace(/[^\w-]+/g, "-").slice(0, 40) + ext; }
+
+  // Returns a smaller File, or the original if it cannot be read but is small, or null.
+  function shrink(file, edge, quality, isLogo) {
+    if (file.type === "image/svg+xml") return Promise.resolve(file.size < 1.5e6 ? file : null);
+    return loadImage(file).then(function (img) {
+      var w = img.width, h = img.height, s = Math.min(1, edge / Math.max(w, h));
+      var c = document.createElement("canvas");
+      c.width = Math.max(1, Math.round(w * s)); c.height = Math.max(1, Math.round(h * s));
+      var ctx = c.getContext("2d");
+      var png = isLogo && /png|gif|webp/i.test(file.type);
+      if (!png) { ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, c.width, c.height); }
+      ctx.drawImage(img, 0, 0, c.width, c.height);
+      if (img.close) img.close();
+      return new Promise(function (res) {
+        c.toBlob(function (b) {
+          if (!b) return res(file.size < 3e6 ? file : null);
+          var out = new File([b], baseName(file, png ? ".png" : ".jpg"), { type: png ? "image/png" : "image/jpeg" });
+          var orig = /jpe?g|png/i.test(file.type) && file.size <= out.size && s === 1;
+          res(orig ? file : out);
+        }, png ? "image/png" : "image/jpeg", quality);
+      });
+    }).catch(function () { return file.size < 3e6 ? file : null; });
+  }
+
+  function prepare() {
+    var steps = [[1920, 0.82], [1600, 0.74], [1280, 0.68], [1024, 0.62]];
+    function attempt(i) {
+      var e = steps[i][0], q = steps[i][1];
+      return Promise.all([
+        picks.logo ? shrink(picks.logo, 1200, 0.9, true) : null,
+        picks.hero ? shrink(picks.hero, e, q, false) : null
+      ].concat(picks.more.map(function (f) { return shrink(f, e, q, false); }))).then(function (out) {
+        var total = out.reduce(function (t, f) { return t + (f ? f.size : 0); }, 0);
+        if (total > BUDGET && i < steps.length - 1) return attempt(i + 1);
+        return { logo: out[0], hero: out[1], more: out.slice(2).filter(Boolean), total: total };
+      });
+    }
+    return attempt(0);
+  }
+
+  function hasPhotos() { return !!(picks.logo || picks.hero || picks.more.length); }
+
+  function showDone() {
+    document.getElementById("formCard").style.display = "none";
+    var done = document.getElementById("done");
+    done.classList.add("on");
+    done.scrollIntoView({ behavior: "smooth", block: "center" });
+    if (window.gtag) gtag("event", "generate_lead", { form: "premium-demo", photos: (picks.logo ? 1 : 0) + (picks.hero ? 1 : 0) + picks.more.length });
+  }
+
   form.addEventListener("submit", function (e) {
     if (!form.checkValidity()) return;
     e.preventDefault();
     var btn = document.getElementById("goBtn");
-    btn.disabled = true; btn.textContent = "Sending...";
-    var data = new URLSearchParams(new FormData(form)).toString();
-    fetch("/", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: data })
-      .then(function (r) {
-        if (!r.ok) throw new Error("bad");
-        document.getElementById("formCard").style.display = "none";
-        var done = document.getElementById("done");
-        done.classList.add("on");
-        done.scrollIntoView({ behavior: "smooth", block: "center" });
-        if (window.gtag) gtag("event", "generate_lead", { form: "premium-demo" });
-      })
-      .catch(function () { form.submit(); });
+    btn.disabled = true;
+    btn.textContent = hasPhotos() ? "Getting your photos ready..." : "Sending...";
+    var ready = hasPhotos() ? prepare() : Promise.resolve(null);
+    ready.then(function (p) {
+      var fd = new FormData(form);
+      ["logo", "photo_hero", "photo_1", "photo_2", "photo_3", "photo_4"].forEach(function (k) { fd.delete(k); });
+      if (p) {
+        if (p.total > 7.8 * 1024 * 1024) throw new Error("too-big");
+        if (p.logo) fd.append("logo", p.logo, p.logo.name);
+        if (p.hero) fd.append("photo_hero", p.hero, p.hero.name);
+        p.more.forEach(function (f, i) { fd.append("photo_" + (i + 1), f, f.name); });
+      }
+      btn.textContent = "Sending...";
+      // No Content-Type header: the browser sets the multipart boundary itself.
+      return fetch("/", { method: "POST", body: fd });
+    }).then(function (r) {
+      if (!r.ok) throw new Error("bad");
+      showDone();
+    }).catch(function (err) {
+      if (!hasPhotos()) { form.submit(); return; }
+      btn.disabled = false;
+      btn.textContent = "Build my free sample website";
+      say(err && err.message === "too-big"
+        ? "Those photos are too large to send together. Please remove one or two and try again."
+        : "Something went wrong sending your photos. Please try again, or remove the photos and send the form without them.");
+      note.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
   });
 })();
 </script>
