@@ -51,7 +51,7 @@
           {"label": "Pay half now", "detail": "$249 today, $248 when your site goes live", "href": "https://buy.stripe.com/6oUfZhcR3fcygpbabQcMM0g"},
           {"label": "Start with $100", "detail": "$100 today, then $79.40 a month for 5 months", "href": "/payment-plan/#plan-form"}
         ],
-        "pay_note": "No interest and no credit check on either plan. On the monthly plan your card is charged once a month and stops by itself after the last payment; the site stays on our hosting until it is paid off, then it is yours outright. At checkout you can also pick Klarna, which lets you pay Klarna over time while the package is paid in full.",
+        "pay_note": "No interest and no credit check on either plan. On the monthly plan your card is charged once a month and stops by itself after the last payment; the site stays on our hosting, included at no extra charge, until it is paid off, then it is yours outright. At checkout you can also pick Klarna, which lets you pay Klarna over time while the package is paid in full.",
         "features": [
           "5-page website: home, services, about, contact and service area",
           "Every page written for your business by hand, never filled into a template",
@@ -78,7 +78,7 @@
           {"label": "Pay half now", "detail": "$499 today, $498 when your site goes live", "href": "https://buy.stripe.com/6oU3cv9ER0hE2yl3NscMM0f"},
           {"label": "Start with $200", "detail": "$200 today, then $159.40 a month for 5 months", "href": "/payment-plan/#plan-form"}
         ],
-        "pay_note": "No interest and no credit check on either plan. On the monthly plan your card is charged once a month and stops by itself after the last payment; the site stays on our hosting until it is paid off, then it is yours outright. At checkout you can also pick Klarna, which lets you pay Klarna over time while the package is paid in full.",
+        "pay_note": "No interest and no credit check on either plan. On the monthly plan your card is charged once a month and stops by itself after the last payment; the site stays on our hosting, included at no extra charge, until it is paid off, then it is yours outright. At checkout you can also pick Klarna, which lets you pay Klarna over time while the package is paid in full.",
         "features": [
           "Everything in Starter, plus:",
           "10-page website with a photo gallery",
@@ -101,7 +101,7 @@
           {"label": "Pay half now", "detail": "$999 today, $998 when your site goes live", "href": "https://buy.stripe.com/4gMaEX8ANd4q0qd6ZEcMM0e"},
           {"label": "Start with $200", "detail": "$200 today, then $359.40 a month for 5 months", "href": "/payment-plan/#plan-form"}
         ],
-        "pay_note": "No interest and no credit check on either plan. On the monthly plan your card is charged once a month and stops by itself after the last payment; the site stays on our hosting until it is paid off, then it is yours outright. At checkout you can also pick Klarna, which lets you pay Klarna over time while the package is paid in full.",
+        "pay_note": "No interest and no credit check on either plan. On the monthly plan your card is charged once a month and stops by itself after the last payment; the site stays on our hosting, included at no extra charge, until it is paid off, then it is yours outright. At checkout you can also pick Klarna, which lets you pay Klarna over time while the package is paid in full.",
         "features": [
           "Everything in Pro, plus:",
           "Keyword research across your whole service area first",
