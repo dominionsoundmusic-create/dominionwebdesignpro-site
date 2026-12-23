@@ -5,6 +5,8 @@
   {% with top=True %}{% include "partials/social.html" %}{% endwith %}
 </div>
 <header class="site-header">
+  {# Santa flies behind the menu: hides itself after December 31, 2026, with the red banner #}
+  <div class="santa-lane" aria-hidden="true" data-ends="2027-01-01T06:00:00Z"><img class="santa" src="/images/xmas/santa-sleigh.svg" alt="" width="464" height="100" decoding="async"></div>
   <div class="site-header__inner">
     <a class="logo" href="/" aria-label="{{ b.name }} home">
       <img src="{{ b.logo_header or b.logo }}" alt="{{ b.name }}" width="{{ b.logo_width }}" height="{{ b.logo_height }}">
@@ -56,5 +58,5 @@
   </div>
 </header>
 {# Christmas special bar: remove after December 31, 2026 #}
-{% if page.url != '/christmas-special/' %}<div class="xmas-bar" role="note" data-ends="2027-01-01T06:00:00Z"><a href="/christmas-special/"><strong>Christmas special:</strong> the Agency website package is half price, $998 instead of $1,997, through December 31. <span class="xmas-bar__go">See the deal</span></a></div>{% endif %}
+{% if page.url != '/christmas-special/' %}<div class="xmas-bar" role="note" data-ends="2027-01-01T06:00:00Z"><span class="icicles" aria-hidden="true"></span><a href="/christmas-special/"><strong>Christmas special:</strong> the Agency website package is half price, $998 instead of $1,997, through December 31. <span class="xmas-bar__go">See the deal</span></a></div>{% endif %}
 <div id="google_translate_element" hidden></div>
