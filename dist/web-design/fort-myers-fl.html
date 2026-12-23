@@ -662,6 +662,20 @@ body > .skiptranslate { display: none !important; }
 @media print{.listen-btn{display:none}}
 .promo-ended{background:#0A0F1A;color:#fff;padding:14px var(--rail,22px);margin:0;font-size:1.02rem}
 .promo-ended a{color:var(--gold,#F5A623)}
+/* Christmas decorations (Dec 2026): icicle lights on the red banner, Santa behind the menu. Both leave with data-ends. */
+.xmas-bar{position:relative;padding-top:44px;overflow:hidden}
+.icicles,.icicles::before,.icicles::after{position:absolute;left:0;right:0;top:0;height:44px;background:url(/images/xmas/icicles-0.svg) 50% 0 repeat-x;pointer-events:none}
+.icicles::before,.icicles::after{content:""}
+.icicles::before{background-image:url(/images/xmas/icicles-1.svg);animation:twinkle 3.2s ease-in-out infinite}
+.icicles::after{background-image:url(/images/xmas/icicles-2.svg);animation:twinkle 3.2s ease-in-out -1.6s infinite}
+@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.25}}
+/* Santa has his own strip above the menu; the strip scrolls away so the sticky menu stays its normal size */
+.santa-lane{position:relative;height:46px;overflow:hidden;pointer-events:none;background:radial-gradient(circle at 6% 40%,#fff 0 1px,transparent 1.6px),radial-gradient(circle at 21% 70%,#fff 0 1px,transparent 1.6px),radial-gradient(circle at 37% 28%,#ffe9a8 0 1.3px,transparent 2px),radial-gradient(circle at 52% 66%,#fff 0 1px,transparent 1.6px),radial-gradient(circle at 68% 30%,#fff 0 1.2px,transparent 1.8px),radial-gradient(circle at 81% 72%,#ffe9a8 0 1px,transparent 1.6px),radial-gradient(circle at 94% 36%,#fff 0 1.2px,transparent 1.8px)}
+.site-header:has(.santa-lane:not([hidden])){top:-46px}
+.santa-lane .santa{position:absolute;left:0;top:3px;width:186px;height:auto;max-width:none;animation:santa-fly 26s linear infinite}
+@keyframes santa-fly{0%{transform:translate3d(-190px,1px,0)}20%{transform:translate3d(calc(20vw - 114px),-2px,0)}40%{transform:translate3d(calc(40vw - 76px),2px,0)}60%{transform:translate3d(calc(60vw - 38px),-2px,0)}80%{transform:translate3d(80vw,2px,0)}100%{transform:translate3d(100vw,0,0)}}
+body:has(.santa-lane:not([hidden])) .hero__inner{padding-top:clamp(28px,2.6vw,38px)}
+@media(prefers-reduced-motion:reduce){.santa-lane .santa{transform:translate3d(calc(50vw - 93px),0,0)}}
 </style>
 <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -1921,6 +1935,7 @@ body > .skiptranslate { display: none !important; }
   <li><a href="https://www.youtube.com/@DominionWebDesignPro" target="_blank" rel="noopener" aria-label="Dominion Web Design Pro on YouTube (opens in a new tab)"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15.1V8.9l5.2 3.1-5.2 3.1z"/></svg></a></li>
 </ul></div>
 <header class="site-header">
+  <div class="santa-lane" aria-hidden="true" data-ends="2027-01-01T06:00:00Z"><img class="santa" src="/images/xmas/santa-sleigh.svg" alt="" width="464" height="100" decoding="async"></div>
   <div class="site-header__inner">
     <a class="logo" href="/" aria-label="Dominion Web Design Pro home">
       <img src="/images/dominion-logo-header.svg" alt="Dominion Web Design Pro" width="264" height="64">
@@ -1994,7 +2009,7 @@ body > .skiptranslate { display: none !important; }
     </div>
   </div>
 </header>
-<div class="xmas-bar" role="note" data-ends="2027-01-01T06:00:00Z"><a href="/christmas-special/"><strong>Christmas special:</strong> the Agency website package is half price, $998 instead of $1,997, through December 31. <span class="xmas-bar__go">See the deal</span></a></div><div id="google_translate_element" hidden></div><main id="main">
+<div class="xmas-bar" role="note" data-ends="2027-01-01T06:00:00Z"><span class="icicles" aria-hidden="true"></span><a href="/christmas-special/"><strong>Christmas special:</strong> the Agency website package is half price, $998 instead of $1,997, through December 31. <span class="xmas-bar__go">See the deal</span></a></div><div id="google_translate_element" hidden></div><main id="main">
 <section class="hero hero--full">
 <picture><source type="image/webp" srcset="/images/w/images-heroes-website-builder-vs-web-designer-hero-480.webp 480w, /images/w/images-heroes-website-builder-vs-web-designer-hero-800.webp 800w, /images/w/images-heroes-website-builder-vs-web-designer-hero-1200.webp 1200w, /images/w/images-heroes-website-builder-vs-web-designer-hero-1600.webp 1600w, /images/w/images-heroes-website-builder-vs-web-designer-hero-1920.webp 1920w" sizes="100vw"><img src="/images/heroes/website-builder-vs-web-designer-hero.jpg" alt="Owner of a small gift and card shop working on a laptop at a wooden counter beside a calculator and receipts, sunlit front window behind her" width="1920" height="1080" class="hero__img" loading="eager" fetchpriority="high" decoding="async" style="object-position:65% 50%"></picture>  <div class="hero__fade" aria-hidden="true"></div>
   <div class="hero__inner">
