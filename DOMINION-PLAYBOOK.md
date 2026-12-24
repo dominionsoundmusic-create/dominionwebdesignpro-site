@@ -1,6 +1,6 @@
 # The Dominion Playbook
 
-Version 1.1, December 24, 2026. Written for Maurice Johnson, Dominion Digital Group.
+Version 1.2, December 24, 2026. Written for Maurice Johnson, Dominion Digital Group.
 
 This is Dominion's own website build and rebuild playbook. It keeps the bones of Dominic and
 Dalton's Website Builder Prompt Playbook 2.0 (a fact brief first, one page at a time, checks at
@@ -33,13 +33,22 @@ log exists.
    piece by piece: every push is a Netlify deploy and costs money.
 7. **Copy rules.** No em or en dashes in visible copy (the Jesse Duplantis credit is the one
    exception). No eyebrow labels above headings. American spelling. Short paragraphs. Button text
-   says what happens ("Get my free demo", not "Submit"). Banned: "your trusted partner",
+   says what happens ("Get my free demo", not "Submit"). No matched pairs of slogan scraps
+   (two short boasts back to back, on one line or split over two). Write a full, specific sentence.
+   Banned: "your trusted partner",
    "one-stop solution", "look no further", "unmatched excellence", "we've got you covered",
    "cutting-edge", "elevate your", "in today's digital age".
 8. **Reread the rules before every step.** Long builds drift. Open these operating rules, the
    design rules and the fact brief again at the start of each step, and note it in the run log.
 9. **Independent fact-check before launch.** A separate checker that did not write the pages
    checks every claim and source. Never call a page fact-checked unless that ran.
+
+10. **Proof, not promises, in every report.** Mark each check passed, failed or not checked, and say
+   which page and how it was tested. "The build ran" proves nothing about how a page looks or
+   whether a form delivers. Anything that could not be tested is written down as not checked.
+11. **A headline says what and where.** The H1 on a home, service or town page names the real
+   service and the real place. A town page uses that town, never the home-office town. Decide every
+   H1 in the page plan, before writing.
 
 ## Maurice's design rules (check every one on every site)
 
@@ -143,6 +152,10 @@ image.
   the free demo, contact details, and links to the key pages and guides, so AI tools can read the
   site's main facts in one place.
 - robots.txt allows search and AI crawlers and points to the sitemap.
+- Check **every** page, not a sample, and read what the server sends before any script runs: the
+  title, description, H1, canonical and main text must already be in it.
+- A made-up address returns a true "not found" (404), not the home page.
+- Menu links, sitemap and canonicals all agree on the same addresses.
 
 ## Phase 5: Checks and handoff
 
@@ -154,7 +167,8 @@ expired promos showing, no copy from another site.
 anything. One H1, headings in order, alt text, visible focus, keyboard menus, buttons with names.
 
 **Step 19. Function check.** Forms, tools, phone links, translate toggle, Listen button and GA4
-phone-tap tracking all work. Tool pages load without console errors.
+phone-tap tracking all work. Report a form twice: "it shows on the page" and "a test lead arrived"
+are two separate checks. Tool pages load without console errors.
 
 **Step 20. Final check and handoff.** build.py, check.py (0 errors), similarity, old URLs, dash
 and banned-phrase grep all pass. Independent fact-check done. Run the step 16 search check again after the last
@@ -162,4 +176,5 @@ fix, not only once. Then read every page start to finish on a computer and a pho
 would. Sort what is left into three lists: done, needs an answer from the client, needs a person
 to look. Write a 5-line report Maurice can
 read on his phone: pages, checks, old URLs, overlap range, images still needed, and the one thing
-he must do next. Push only when Maurice says push.
+he must do next. End with one word, READY or NOT READY, and what is blocking it. READY is a test
+result, not permission: push only when Maurice says push.
