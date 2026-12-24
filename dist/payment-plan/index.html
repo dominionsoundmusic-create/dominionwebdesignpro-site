@@ -643,6 +643,9 @@ body > .skiptranslate { display: none !important; }
 .xmas-bar a{color:#fff;text-decoration:none}
 .xmas-bar a:hover .xmas-bar__go,.xmas-bar a:focus-visible .xmas-bar__go{text-decoration:underline}
 .xmas-bar__go{display:inline-block;margin-left:8px;background:var(--gold);color:var(--navy);font-weight:800;padding:2px 12px;border-radius:999px}
+.hero .hero__plans{margin:0 0 20px;color:#fff;font-size:1.12rem;line-height:1.5}
+.hero__plans strong{color:var(--gold)}
+.hero__plans a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
 .hero__promo{display:flex;align-items:center;gap:16px;flex-wrap:wrap;max-width:680px;margin-top:22px;padding:16px 20px;background:#b3261e;color:#fff;border:3px solid var(--gold);border-radius:14px;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.35);line-height:1.45}
 .hero__promo-text{flex:1 1 320px;font-size:1.02rem}
 .hero__promo strong{color:#fff;font-size:1.12rem}
@@ -2006,6 +2009,18 @@ body:has(.santa-lane:not([hidden])) .hero__inner{padding-top:clamp(28px,2.6vw,38
     <figure class="fig"><picture><source type="image/webp" srcset="/images/w/images-cities-marshall-business-480.webp 480w, /images/w/images-cities-marshall-business-800.webp 800w, /images/w/images-cities-marshall-business-1200.webp 1200w" sizes="(max-width: 900px) 100vw, 900px"><img src="/images/cities/marshall-business.jpg" alt="Business owner at a wooden desk reviewing a website on a laptop in a sunny shop office" width="1200" height="686" loading="lazy" decoding="async"></picture></figure>
   </div>
 </section>
+
+<section class="prose" id="plan-video">
+  <h2>Watch how the payment plan works</h2>
+  <figure class="welcome-vid">
+    <button type="button" class="wv-play" aria-label="Play the payment plan video">
+      <img src="/media/payment-plan-poster.jpg" alt="The Starter, Pro and Agency website packages with their payment plan amounts" width="1280" height="720" loading="lazy" decoding="async">
+      <span class="wv-icon" aria-hidden="true"></span>
+    </button>
+    <figcaption>The payment plan in 30 seconds</figcaption>
+  </figure>
+</section>
+<script>(function(){var b=document.querySelector('.wv-play');if(!b)return;b.addEventListener('click',function(){var v=document.createElement('video');v.controls=true;v.autoplay=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='auto';v.width=1280;v.height=720;v.poster='/media/payment-plan-poster.jpg';v.setAttribute('aria-label','Payment plan video');var s=document.createElement('source');s.src='/media/payment-plan.mp4';s.type='video/mp4';v.appendChild(s);b.parentNode.replaceChild(v,b);var p=v.play();if(p&&p.catch)p.catch(function(){})})})();</script>
 
 <section class="prose" id="plan-form" aria-labelledby="plan-h">
   <h2 id="plan-h">Sign up for the payment plan</h2>

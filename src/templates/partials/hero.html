@@ -6,6 +6,7 @@
   <div class="hero__inner">
     <h1>{{ page.h1 }}</h1>
     <p class="hero__lead">{{ h.lead }}</p>
+    {% if h.plans is defined %}<p class="hero__plans"><strong>Payment plans available.</strong> No interest, no credit check. <a href="/payment-plan/">See the plans</a></p>{% endif %}
     <div class="btn-row">
       <a class="btn btn--gold" href="{{ h.primary_href | default(site.cta.primary_href) }}">{{ h.primary_label | default(site.cta.primary_label) }}</a>
       <a class="btn btn--ghost" href="{{ h.secondary_href | default(site.cta.secondary_href) }}">{{ h.secondary_label | default(site.cta.secondary_label) }}</a>
