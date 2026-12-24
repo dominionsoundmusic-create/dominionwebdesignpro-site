@@ -1,6 +1,6 @@
 # The Dominion Playbook
 
-Version 1, December 19, 2026. Written for Maurice Johnson, Dominion Digital Group.
+Version 1.1, December 24, 2026. Written for Maurice Johnson, Dominion Digital Group.
 
 This is Dominion's own website build and rebuild playbook. It keeps the bones of Dominic and
 Dalton's Website Builder Prompt Playbook 2.0 (a fact brief first, one page at a time, checks at
@@ -36,7 +36,9 @@ log exists.
    says what happens ("Get my free demo", not "Submit"). Banned: "your trusted partner",
    "one-stop solution", "look no further", "unmatched excellence", "we've got you covered",
    "cutting-edge", "elevate your", "in today's digital age".
-8. **Independent fact-check before launch.** A separate checker that did not write the pages
+8. **Reread the rules before every step.** Long builds drift. Open these operating rules, the
+   design rules and the fact brief again at the start of each step, and note it in the run log.
+9. **Independent fact-check before launch.** A separate checker that did not write the pages
    checks every claim and source. Never call a page fact-checked unless that ran.
 
 ## Maurice's design rules (check every one on every site)
@@ -85,7 +87,10 @@ social profile and directory listing, so search engines and AI tools get one cle
 text). Pricing cards easy to read.
 
 **Step 6. Header, footer and routes.** Branded header with phone (tap to call), EN/ES toggle,
-social links top and footer, Listen button, breadcrumbs on inner pages. Every old URL still
+social links top and footer, Listen button, breadcrumbs on inner pages. **Name, address and phone
+in the footer of every page**, together in one block and spelled exactly the same as the Google
+Business Profile and the schema. If the business does not show its street address to the public,
+use the name, town and phone instead, and follow the intake's address rule. Every old URL still
 returns a page or a 301 to the closest page (check_old_urls.py proves it).
 
 ## Phase 3: Pages, one at a time
@@ -97,20 +102,25 @@ honest proof only, FAQs.
 
 **Step 9. Each service page.** Written for its keyword. The quick answer first, then what is
 included, the price, who it fits, real examples of the work process (never invented clients),
-3 to 6 FAQs in the words people search.
+3 to 6 FAQs in the words people search. **Vary the layout too, not just the words:** two service
+pages side by side should not have the same sections in the same order. One page at a time, never
+a batch, because batches come out shorter and more generic.
 
 **Step 10. Service areas overview.** Every town page grouped by state, each with a one-line
 summary.
 
 **Step 11. Each town page.** Written for that town: its real business makeup, corridors and
 neighborhoods, its chamber or small business help, why local search matters there. Cite
-sources. Honest about where the work is done.
+sources. Honest about where the work is done. FAQs are written fresh for each town, never the same
+questions with the town name swapped.
 
 **Step 12. About, FAQ and guides.** The owner's real story. Guides answer the strongest question
 keywords with researched, cited facts and a visible "Updated" date.
 
 **Step 13. Contact and forms.** Every form rendered in the static HTML with its exact name and
-fields, so Netlify detects it. Thank-you pages noindex.
+fields, so Netlify detects it. Keep it short: name, phone, email, what they need, and the address
+only when the job needs it. Send one real test through and see the alert arrive. Thank-you pages
+noindex.
 
 ## Phase 4: Proof, media and search
 
@@ -140,12 +150,16 @@ image.
 expired promos showing, no copy from another site.
 
 **Step 18. Responsive and accessibility check.** No sideways scrolling at 1440, 1024, 768 and
-390 wide. One H1, headings in order, alt text, visible focus, keyboard menus, buttons with names.
+390 wide. Phones get their own full pass, page by page, and a second pass if the first one finds
+anything. One H1, headings in order, alt text, visible focus, keyboard menus, buttons with names.
 
 **Step 19. Function check.** Forms, tools, phone links, translate toggle, Listen button and GA4
 phone-tap tracking all work. Tool pages load without console errors.
 
 **Step 20. Final check and handoff.** build.py, check.py (0 errors), similarity, old URLs, dash
-and banned-phrase grep all pass. Independent fact-check done. Write a 5-line report Maurice can
+and banned-phrase grep all pass. Independent fact-check done. Run the step 16 search check again after the last
+fix, not only once. Then read every page start to finish on a computer and a phone, as a customer
+would. Sort what is left into three lists: done, needs an answer from the client, needs a person
+to look. Write a 5-line report Maurice can
 read on his phone: pages, checks, old URLs, overlap range, images still needed, and the one thing
 he must do next. Push only when Maurice says push.
