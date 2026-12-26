@@ -679,6 +679,15 @@ body > .skiptranslate { display: none !important; }
 @keyframes santa-fly{0%{transform:translate3d(-190px,1px,0)}20%{transform:translate3d(calc(20vw - 114px),-2px,0)}40%{transform:translate3d(calc(40vw - 76px),2px,0)}60%{transform:translate3d(calc(60vw - 38px),-2px,0)}80%{transform:translate3d(80vw,2px,0)}100%{transform:translate3d(100vw,0,0)}}
 body:has(.santa-lane:not([hidden])) .hero__inner{padding-top:clamp(28px,2.6vw,38px)}
 @media(prefers-reduced-motion:reduce){.santa-lane .santa{transform:translate3d(calc(50vw - 93px),0,0)}}
+
+/* Home: color picker section */
+.split--colors { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: center; }
+.color-video { margin: 0; }
+.color-video video { width: 100%; height: auto; aspect-ratio: 16/9; border-radius: 12px; display: block; background: var(--navy); border: 2px solid var(--gold); }
+.color-video figcaption { color: var(--white); font-weight: 700; margin-top: 10px; }
+.band--blue .steps > li::before { background: var(--gold); color: var(--navy); }
+.band--blue .steps > li strong { color: var(--white); }
+@media (max-width: 900px) { .split--colors { grid-template-columns: minmax(0, 1fr); } }
 </style>
 <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -2025,7 +2034,7 @@ body:has(.santa-lane:not([hidden])) .hero__inner{padding-top:clamp(28px,2.6vw,38
 
 <section class="prose" id="samples" aria-labelledby="samples-h">
   <h2 id="samples-h">See What We Can Build for You</h2>
-  <p>Maurice built ten sample websites, each in its own style, so you can see the work before you ask for anything. The businesses on them are made up; the design, the writing and the speed are the real thing. Tap a card to open the whole site, then picture your own name on it.</p>
+  <p>Maurice built twelve sample websites, each in its own style, so you can see the work before you ask for anything. The businesses on them are made up; the design, the writing and the speed are the real thing. Tap a card to open the whole site, then tap a color at the top and watch it change.</p>
   <div class="cards cards--four">
     <article class="card">
       <picture><source type="image/webp" srcset="/images/w/images-samples-brightline-web-studio-480.webp 480w, /images/w/images-samples-brightline-web-studio-800.webp 800w, /images/w/images-samples-brightline-web-studio-1200.webp 1200w" sizes="(max-width: 700px) 100vw, 400px"><img src="/images/samples/brightline-web-studio.jpg" alt="Row of small shops along a brick downtown sidewalk, from the Brightline Web Studio sample site" width="1200" height="675" loading="lazy" decoding="async"></picture>
@@ -2060,7 +2069,26 @@ body:has(.santa-lane:not([hidden])) .hero__inner{padding-top:clamp(28px,2.6vw,38
       </div>
     </article>
   </div>
-  <p class="center"><a class="btn btn--blue" href="https://dominion-demos.netlify.app/showcase/">See all ten sample websites</a></p>
+  <p class="center"><a class="btn btn--blue" href="https://dominion-demos.netlify.app/showcase/">See all twelve sample websites</a></p>
+</section>
+
+<section class="band band--blue" id="colors" aria-labelledby="colors-h">
+  <div class="wide">
+    <h2 id="colors-h">Pick the Colors You Want Before We Build It</h2>
+    <p class="section-intro">Every one of the twelve sample websites has a color picker across the top. One tap changes the whole site, so you can see your colors on a real page instead of trying to picture them.</p>
+    <div class="split split--colors">
+      <figure class="color-video"><video controls playsinline preload="none" width="1280" height="720" poster="/video/color-picker-poster.webp" aria-label="How the color picker works, 30 seconds, with captions"><source src="/video/color-picker.mp4" type="video/mp4"></video><figcaption>Watch how it works (30 seconds)</figcaption></figure>
+      <div>
+        <ol class="steps">
+          <li><strong>Open a style you like</strong>There are twelve, from bold and dark to soft and simple. Your trade does not have to match.</li>
+          <li><strong>Tap a color</strong>The menu, buttons and headings all change together. The original and eight other sets are there to try.</li>
+          <li><strong>Press &ldquo;I want this look&rdquo;</strong>Leave your name and a phone number or email. Your choice goes straight to Maurice, and he uses it when he builds your free sample website.</li>
+        </ol>
+        <p>Already have a logo? He can match the site to it instead.</p>
+        <p><a class="btn btn--gold" href="https://dominion-demos.netlify.app/showcase/roofing/">Try the color picker</a></p>
+      </div>
+    </div>
+  </div>
 </section>
 
 <section class="prose" id="services">

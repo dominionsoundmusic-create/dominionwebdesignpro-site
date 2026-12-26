@@ -679,6 +679,15 @@ body > .skiptranslate { display: none !important; }
 @keyframes santa-fly{0%{transform:translate3d(-190px,1px,0)}20%{transform:translate3d(calc(20vw - 114px),-2px,0)}40%{transform:translate3d(calc(40vw - 76px),2px,0)}60%{transform:translate3d(calc(60vw - 38px),-2px,0)}80%{transform:translate3d(80vw,2px,0)}100%{transform:translate3d(100vw,0,0)}}
 body:has(.santa-lane:not([hidden])) .hero__inner{padding-top:clamp(28px,2.6vw,38px)}
 @media(prefers-reduced-motion:reduce){.santa-lane .santa{transform:translate3d(calc(50vw - 93px),0,0)}}
+
+/* Home: color picker section */
+.split--colors { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: center; }
+.color-video { margin: 0; }
+.color-video video { width: 100%; height: auto; aspect-ratio: 16/9; border-radius: 12px; display: block; background: var(--navy); border: 2px solid var(--gold); }
+.color-video figcaption { color: var(--white); font-weight: 700; margin-top: 10px; }
+.band--blue .steps > li::before { background: var(--gold); color: var(--navy); }
+.band--blue .steps > li strong { color: var(--white); }
+@media (max-width: 900px) { .split--colors { grid-template-columns: minmax(0, 1fr); } }
 </style>
 <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -2023,6 +2032,12 @@ body:has(.santa-lane:not([hidden])) .hero__inner{padding-top:clamp(28px,2.6vw,38
   <p>Only the optional AI agents and hosting. The AI chat widget on Pro is free for 7 days, then $297 a month. The AI phone agent on Agency is free for 7 days, then $297 a month with 500 minutes included and 25 cents a minute after that, cancel any time. Hosting, maintenance and updates are included while you keep an agent, or without one, $49 a month on Starter and Pro and the Agency Care Plan at $97 a month (hosting, small text and photo changes whenever you ask, keeping your city and service pages up to date, and keeping your Google Business Profile current).</p>
   <h3>Is there a contract or a deposit?</h3>
   <p>No deposit and no contract. You see the free demo first and pay only if you choose a package. Payment goes through Stripe checkout.</p>
+</section>
+
+<section class="prose">
+  <h2>Style and colors</h2>
+  <h3>Can I choose the colors for my website?</h3>
+  <p>Yes. Open any of the <a href="https://dominion-demos.netlify.app/showcase/">twelve sample websites</a> and tap a color at the top. The whole site changes so you can see it for real. When you like one, press &ldquo;I want this look,&rdquo; leave your name and a phone number or email, and Maurice builds your free sample website in that style and those colors. If you have a logo, he can match it.</p>
 </section>
 
 <section class="band band--tint band--blue">
