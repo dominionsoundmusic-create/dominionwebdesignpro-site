@@ -688,6 +688,14 @@ body:has(.santa-lane:not([hidden])) .hero__inner{padding-top:clamp(28px,2.6vw,38
 .band--blue .steps > li::before { background: var(--gold); color: var(--navy); }
 .band--blue .steps > li strong { color: var(--white); }
 @media (max-width: 900px) { .split--colors { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- customer review card ---------- */
+.review-card { margin: 0; background: var(--navy); color: var(--white); border-radius: var(--radius); padding: 28px 30px; }
+.review-card .review-card__stars { margin: 0 0 10px; color: #f8c96e !important; font-size: 1.9rem; line-height: 1; letter-spacing: .08em; }
+.review-card blockquote { margin: 0; padding: 0; border: 0; background: none; color: var(--white); font-size: 1.15rem; }
+.review-card blockquote p { margin: 0 0 16px; color: #fff !important; }
+.review-card figcaption { color: #d5e0ee; font-size: 1rem; text-align: left; }
+.review-card figcaption strong { display: block; color: var(--white); }
 </style>
 <script type="application/ld+json">{
  "@context": "https://schema.org",
