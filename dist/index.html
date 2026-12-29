@@ -688,6 +688,14 @@ body:has(.santa-lane:not([hidden])) .hero__inner{padding-top:clamp(28px,2.6vw,38
 .band--blue .steps > li::before { background: var(--gold); color: var(--navy); }
 .band--blue .steps > li strong { color: var(--white); }
 @media (max-width: 900px) { .split--colors { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- customer review card ---------- */
+.review-card { margin: 0; background: var(--navy); color: var(--white); border-radius: var(--radius); padding: 28px 30px; }
+.review-card .review-card__stars { margin: 0 0 10px; color: #f8c96e !important; font-size: 1.9rem; line-height: 1; letter-spacing: .08em; }
+.review-card blockquote { margin: 0; padding: 0; border: 0; background: none; color: var(--white); font-size: 1.15rem; }
+.review-card blockquote p { margin: 0 0 16px; color: #fff !important; }
+.review-card figcaption { color: #d5e0ee; font-size: 1rem; text-align: left; }
+.review-card figcaption strong { display: block; color: var(--white); }
 </style>
 <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -2255,6 +2263,27 @@ body:has(.santa-lane:not([hidden])) .hero__inner{padding-top:clamp(28px,2.6vw,38
   <li><a href="/web-design/nacogdoches-tx.html">Nacogdoches, TX</a></li>
   <li><a href="/web-design/texarkana-tx.html">Texarkana, TX</a></li>
 </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band band--gold" id="reviews" aria-labelledby="reviews-h">
+  <div class="wide">
+    <div class="split">
+      <div>
+        <h2 id="reviews-h">Did we build your website? Tell people how it went.</h2>
+        <p>We are a small East Texas business, and a Google review helps the next owner decide whether to call us. It takes about a minute. Say what we built, what it was like to work with us, and what you think of your website now.</p>
+        <p>Know another business owner who needs a website? Share our link with them.</p>
+        <div class="btn-row">
+          <a class="btn btn--navy" href="https://g.page/r/Ce0hSTxb0nFNEAI/review" target="_blank" rel="noopener">Leave a Google review<span class="sr"> (opens in a new tab)</span></a>
+          <a class="btn btn--outline" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdominionwebdesignpro.com%2F" target="_blank" rel="noopener">Share us on Facebook<span class="sr"> (opens in a new tab)</span></a>
+        </div>
+      </div>
+      <figure class="review-card">
+        <p class="review-card__stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+        <blockquote><p>My experience with Dominion Web Design Pro was very professional!!! I have no complaints the work they do is exceptional!!</p></blockquote>
+        <figcaption><strong>Taylor McCarty</strong>Google review, December 2026. Maurice built Taylor's website as a gift, at no charge.</figcaption>
+      </figure>
     </div>
   </div>
 </section>
