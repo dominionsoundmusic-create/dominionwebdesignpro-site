@@ -128,6 +128,7 @@ footer{border-top:1px solid var(--dark3);color:var(--muted);text-align:center;pa
 .thumb button{position:absolute;top:3px;right:3px;width:24px;height:24px;border-radius:50%;border:0;background:#EF4444;color:#fff;font-weight:800;line-height:24px;padding:0;cursor:pointer}
 .upnote{font-size:.82em;color:var(--gold);margin-top:8px;min-height:1em}
 .when{margin-top:14px;color:var(--text);font-size:1.02em}.when strong{color:var(--gold)}.opt{text-transform:none;letter-spacing:0}.hp{position:absolute;left:-9999px}.consent{font-size:.8em;color:var(--muted);margin:4px 0 14px}.status a{color:var(--gold)}
+.aicall{display:flex;gap:14px;align-items:flex-start;margin:6px 0 16px;padding:16px;border:2px solid var(--gold);border-radius:10px;background:#0a1628}.aicall input{flex:0 0 30px;width:30px;height:30px;margin:2px 0 0;accent-color:#c9a84c;cursor:pointer}.aicall label{margin:0;font-size:.95em;font-weight:400;letter-spacing:0;text-transform:none;line-height:1.55;color:#fff;cursor:pointer}.aicall strong{color:#e8c97a;font-size:1.08em}.aicall input:focus-visible{outline:3px solid #fff;outline-offset:3px}
 </style>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg"><script async src="https://www.googletagmanager.com/gtag/js?id=G-3MZXMC1JKS"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-3MZXMC1JKS');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a){gtag('event','phone_call_click',{phone_number:a.getAttribute('href').slice(4),link_url:location.pathname});}},true);</script>
@@ -247,6 +248,10 @@ footer{border-top:1px solid var(--dark3);color:var(--muted);text-align:center;pa
       <div class="field">
         <label for="message">Anything specific? <span class="opt">(optional)</span></label>
         <textarea id="message" name="message" placeholder="We do emergency service 24/7 and we've been family owned since 1998."></textarea>
+      </div>
+      <div class="aicall">
+        <input id="aiCallOk" name="ai_call_ok" type="checkbox" value="Yes, Dominion Web Design Pro may call me at the number I gave above using an AI voice (an artificial or prerecorded voice) about my free sample and its website services. This is optional. I don't have to agree to get my sample or to buy anything, and I can tell you to stop the calls at any time.">
+        <label for="aiCallOk"><strong>Okay for our AI assistant to call me</strong> <span class="opt">(optional)</span><br>Yes, Dominion Web Design Pro may call me at the number I gave above using an AI voice (an artificial or prerecorded voice) about my free sample and its website services. This is optional. I don't have to agree to get my sample or to buy anything, and I can tell you to stop the calls at any time.</label>
       </div>
       <p class="consent">By sending this you agree that Dominion Web Design Pro may text, call or email you about your sample website. Message and data rates may apply. Reply STOP to opt out.</p>
       <button class="btn btn-blue" type="submit" id="goBtn">Build my free sample website</button>
