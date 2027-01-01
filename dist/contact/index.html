@@ -671,6 +671,8 @@ body > .skiptranslate { display: none !important; }
 .icicles::before,.icicles::after{content:""}
 .icicles::before{background-image:url(/images/xmas/icicles-1.svg);animation:twinkle 3.2s ease-in-out infinite}
 .icicles::after{background-image:url(/images/xmas/icicles-2.svg);animation:twinkle 3.2s ease-in-out -1.6s infinite}
+.icicles[hidden]{display:none}
+.xmas-bar:has(.icicles[hidden]){padding-top:10px}
 @keyframes twinkle{0%,100%{opacity:1}50%{opacity:.25}}
 /* Santa has his own strip above the menu; the strip scrolls away so the sticky menu stays its normal size */
 .santa-lane{position:relative;height:46px;overflow:hidden;pointer-events:none;background:radial-gradient(circle at 6% 40%,#fff 0 1px,transparent 1.6px),radial-gradient(circle at 21% 70%,#fff 0 1px,transparent 1.6px),radial-gradient(circle at 37% 28%,#ffe9a8 0 1.3px,transparent 2px),radial-gradient(circle at 52% 66%,#fff 0 1px,transparent 1.6px),radial-gradient(circle at 68% 30%,#fff 0 1.2px,transparent 1.8px),radial-gradient(circle at 81% 72%,#ffe9a8 0 1px,transparent 1.6px),radial-gradient(circle at 94% 36%,#fff 0 1.2px,transparent 1.8px)}
@@ -1973,7 +1975,7 @@ body:has(.santa-lane:not([hidden])) .hero__inner{padding-top:clamp(28px,2.6vw,38
     </div>
   </div>
 </header>
-<div class="xmas-bar" role="note" data-ends="2027-01-01T06:00:00Z"><span class="icicles" aria-hidden="true"></span><a href="/christmas-special/"><strong>Christmas special:</strong> the Agency website package is half price, $998 instead of $1,997, through December 31. <span class="xmas-bar__go">See the deal</span></a></div><div id="google_translate_element" hidden></div><main id="main">
+<div class="xmas-bar" role="note" data-ends="2027-01-16T06:00:00Z"><span class="icicles" aria-hidden="true" data-ends="2027-01-01T06:00:00Z"></span><a href="/christmas-special/"><strong>New Year special:</strong> the Agency website package is half price, $998 instead of $1,997, through January 15. <span class="xmas-bar__go">See the deal</span></a></div><div id="google_translate_element" hidden></div><main id="main">
 <section class="hero hero--full">
 <picture><source type="image/webp" srcset="/images/w/images-heroes-contact-hero-480.webp 480w, /images/w/images-heroes-contact-hero-800.webp 800w, /images/w/images-heroes-contact-hero-1200.webp 1200w, /images/w/images-heroes-contact-hero-1600.webp 1600w, /images/w/images-heroes-contact-hero-1920.webp 1920w" sizes="100vw"><img src="/images/heroes/contact-hero.jpg" alt="Small business owner at a shop counter talking on a phone with a notepad in hand" width="1920" height="1080" class="hero__img" loading="eager" fetchpriority="high" decoding="async"></picture>  <div class="hero__fade" aria-hidden="true"></div>
   <div class="hero__inner">

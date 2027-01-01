@@ -645,6 +645,8 @@ body > .skiptranslate { display: none !important; }
 .icicles::before,.icicles::after{content:""}
 .icicles::before{background-image:url(/images/xmas/icicles-1.svg);animation:twinkle 3.2s ease-in-out infinite}
 .icicles::after{background-image:url(/images/xmas/icicles-2.svg);animation:twinkle 3.2s ease-in-out -1.6s infinite}
+.icicles[hidden]{display:none}
+.xmas-bar:has(.icicles[hidden]){padding-top:10px}
 @keyframes twinkle{0%,100%{opacity:1}50%{opacity:.25}}
 /* Santa has his own strip above the menu; the strip scrolls away so the sticky menu stays its normal size */
 .santa-lane{position:relative;height:46px;overflow:hidden;pointer-events:none;background:radial-gradient(circle at 6% 40%,#fff 0 1px,transparent 1.6px),radial-gradient(circle at 21% 70%,#fff 0 1px,transparent 1.6px),radial-gradient(circle at 37% 28%,#ffe9a8 0 1.3px,transparent 2px),radial-gradient(circle at 52% 66%,#fff 0 1px,transparent 1.6px),radial-gradient(circle at 68% 30%,#fff 0 1.2px,transparent 1.8px),radial-gradient(circle at 81% 72%,#ffe9a8 0 1px,transparent 1.6px),radial-gradient(circle at 94% 36%,#fff 0 1.2px,transparent 1.8px)}

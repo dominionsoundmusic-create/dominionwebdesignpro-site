@@ -57,6 +57,6 @@
     </div>
   </div>
 </header>
-{# Christmas special bar: remove after December 31, 2026 #}
-{% if page.url != '/christmas-special/' %}<div class="xmas-bar" role="note" data-ends="2027-01-01T06:00:00Z"><span class="icicles" aria-hidden="true"></span><a href="/christmas-special/"><strong>Christmas special:</strong> the Agency website package is half price, $998 instead of $1,997, through December 31. <span class="xmas-bar__go">See the deal</span></a></div>{% endif %}
+{# New Year special bar: hides itself after January 15, 2027. The icicles still leave after December 31. #}
+{% if page.url != '/christmas-special/' %}<div class="xmas-bar" role="note" data-ends="2027-01-16T06:00:00Z"><span class="icicles" aria-hidden="true" data-ends="2027-01-01T06:00:00Z"></span><a href="/christmas-special/"><strong>New Year special:</strong> the Agency website package is half price, $998 instead of $1,997, through January 15. <span class="xmas-bar__go">See the deal</span></a></div>{% endif %}
 <div id="google_translate_element" hidden></div>
