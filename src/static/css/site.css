@@ -238,6 +238,7 @@ li { margin-bottom: .35em; }
 .split { display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(24px, 4vw, 56px); align-items: center; }
 .split .fig { margin: 0; }
 .split > :first-child > h2:first-child { margin-top: 0; }
+@media (min-width: 861px) { .split--even { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 860px) { .split { grid-template-columns: 1fr; } }
 /* a two-column block inside the reading column breaks out to the full page width, so its text column is not squeezed to a few words per line */
 @media (min-width: 861px) { .prose .split { grid-template-columns: 1.45fr .55fr; } }
