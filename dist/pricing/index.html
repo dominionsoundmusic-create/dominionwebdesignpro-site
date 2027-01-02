@@ -264,6 +264,7 @@ li { margin-bottom: .35em; }
 .split { display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(24px, 4vw, 56px); align-items: center; }
 .split .fig { margin: 0; }
 .split > :first-child > h2:first-child { margin-top: 0; }
+@media (min-width: 861px) { .split--even { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 860px) { .split { grid-template-columns: 1fr; } }
 /* a two-column block inside the reading column breaks out to the full page width, so its text column is not squeezed to a few words per line */
 @media (min-width: 861px) { .prose .split { grid-template-columns: 1.45fr .55fr; } }
@@ -2067,9 +2068,29 @@ body:has(.santa-lane:not([hidden])) .hero__inner{padding-top:clamp(28px,2.6vw,38
 <p class="plans__note"><strong>We do not sell page counts.</strong> Every page on every plan is researched and written by hand for your business and your town. That is slower than generating a few hundred pages from a template, and it is the reason these pages get read. If the research says your service area needs thirty pages, you get thirty good ones rather than a hundred thin ones.</p>
 </section>
 
+<section class="band band--blue" id="launch-kit">
+  <div class="wide">
+    <div class="split split--even">
+      <div>
+        <h2>Every website comes with a free Launch Kit</h2>
+        <p>The day your website goes live, you also get the pieces that help people find it. They all match your new site, so your Facebook, your signs and your cards look like one business.</p>
+        <ul class="checks">
+          <li><strong>Facebook pictures:</strong> a cover and a profile picture that match your website.</li>
+          <li><strong>Business card and yard sign designs:</strong> ready for your print shop, with a QR code that opens your website.</li>
+          <li><strong>A Google review card:</strong> customers scan it with their phone and go straight to where they can leave you an honest review.</li>
+          <li><strong>Your welcome video for Facebook:</strong> the same video from your website, sized to post. This one comes with Agency, because Agency is the package with the video.</li>
+        </ul>
+        <p>We do the designs at no charge. You pay your own print shop for any printing. The review card needs a Google listing for your business.</p>
+      </div>
+      <figure class="fig"><picture><source type="image/webp" srcset="/images/w/images-body-launch-kit-sample-480.webp 480w, /images/w/images-body-launch-kit-sample-800.webp 800w, /images/w/images-body-launch-kit-sample-1200.webp 1200w, /images/w/images-body-launch-kit-sample-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 900px"><img src="/images/body/launch-kit-sample.jpg" alt="Sample Launch Kit for a made-up tree service: Facebook cover, business card, yard sign, Google review card and video" width="1600" height="1000" loading="lazy" decoding="async"></picture></figure>
+    </div>
+    <p class="small">The picture shows a made-up business, so you can see what the pieces look like.</p>
+  </div>
+</section>
+
 <section class="prose" id="compare">
   <h2>Small business website package comparison, line by line</h2>
-  <p>Everything below comes straight from the package descriptions above. If a line is not in this table, it is not part of the package.</p>
+  <p>Everything below comes straight from the package descriptions and the Launch Kit above. If a line is not in this table, it is not part of the package.</p>
   <div class="table-wrap">
     <table class="stack">
       <thead>
@@ -2091,6 +2112,7 @@ body:has(.santa-lane:not([hidden])) .hero__inner{padding-top:clamp(28px,2.6vw,38
         <tr><th scope="row" data-label="What you get">Your Google reviews displayed on the site</th><td data-label="Starter $497">No</td><td data-label="Pro $997">Yes</td><td data-label="Agency $1,997">Yes</td></tr>
         <tr><th scope="row" data-label="What you get">Custom design for your brand</th><td data-label="Starter $497">No</td><td data-label="Pro $997">No</td><td data-label="Agency $1,997">Yes</td></tr>
         <tr><th scope="row" data-label="What you get">Welcome video made for your business, plus a color picker when it fits your trade</th><td data-label="Starter $497">No</td><td data-label="Pro $997">No</td><td data-label="Agency $1,997">Yes</td></tr>
+        <tr><th scope="row" data-label="What you get">Free Launch Kit: Facebook pictures, business card and yard sign designs, Google review card</th><td data-label="Starter $497">Yes</td><td data-label="Pro $997">Yes</td><td data-label="Agency $1,997">Yes, plus your video sized for Facebook</td></tr>
         <tr><th scope="row" data-label="What you get">AI chat widget (answers 24/7, takes name and number)</th><td data-label="Starter $497">No</td><td data-label="Pro $997">Free 7 days, then $297/mo</td><td data-label="Agency $1,997">Yes, as in Pro</td></tr>
         <tr><th scope="row" data-label="What you get">AI phone agent</th><td data-label="Starter $497">No</td><td data-label="Pro $997">No</td><td data-label="Agency $1,997">Setup included; agent free 7 days, then $297/mo with 500 minutes included and 25 cents a minute after that, cancel any time</td></tr>
         <tr><th scope="row" data-label="What you get">Time to launch</th><td data-label="Starter $497">Ready to review in about 2 days</td><td data-label="Pro $997">Timeline agreed when you order</td><td data-label="Agency $1,997">In waves, the first pages live inside about a week</td></tr>
