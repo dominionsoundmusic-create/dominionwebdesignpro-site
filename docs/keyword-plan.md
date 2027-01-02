@@ -96,6 +96,14 @@ Supporting: seo for websites (14,800, SD 89); web design and seo company (1,300,
 
 Also covers 35 lower-volume variants (under 10/mo), e.g. seo and web design agency in udaipur; web design and seo specialist; web design & seo by digital five; takeoff web design & seo for b2b saas; web design and seo wilkes barre pa; fresco creative marketing seo and web design bath reviews.
 
+### /logo-design/
+
+Target: **logo design cost** (590/mo, SD 10). Pulled Jan 2 2027 with the Dominion keyword tool.
+
+Supporting: logo design price (590, SD 10); logo design charges (590, SD 12); logo design for small business (320, SD 42); how much does logo design cost (320); how much should logo design cost (320); low cost logo design (210, SD 30); typical logo design cost (170, SD 13); average logo design cost (170, SD 13); what size should a logo be (140); freelance logo design cost (70, SD 19); custom logo design cost (20, SD 15); logo design pricing packages (10, SD 18).
+
+Unused: free logo makers (SD 95+), other countries, degree and course costs, other companies' logos.
+
 ### /small-business-website-redesign/
 
 Target: **small business website redesign** (2,400/mo, SD 36)

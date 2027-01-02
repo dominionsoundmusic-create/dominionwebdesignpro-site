@@ -48,8 +48,16 @@
         "summary": "For a business that needs a clean, working website and nothing complicated.",
         "stripe": "https://buy.stripe.com/bJecN59ERe8u6OB4RwcMM0b",
         "pay_options": [
-          {"label": "Pay half now", "detail": "$249 today, $248 when your site goes live", "href": "https://buy.stripe.com/6oUfZhcR3fcygpbabQcMM0g"},
-          {"label": "Start with $100", "detail": "$100 today, then $79.40 a month for 5 months", "href": "/payment-plan/#plan-form"}
+          {
+            "label": "Pay half now",
+            "detail": "$249 today, $248 when your site goes live",
+            "href": "https://buy.stripe.com/6oUfZhcR3fcygpbabQcMM0g"
+          },
+          {
+            "label": "Start with $100",
+            "detail": "$100 today, then $79.40 a month for 5 months",
+            "href": "/payment-plan/#plan-form"
+          }
         ],
         "pay_note": "No interest and no credit check on either plan. On the monthly plan your card is charged once a month and stops by itself after the last payment; the site stays on our hosting, included at no extra charge, until it is paid off, then it is yours outright. At checkout you can also pick Klarna, which lets you pay Klarna over time while the package is paid in full.",
         "features": [
@@ -75,8 +83,16 @@
         "summary": "For a business that wants the website to bring in calls from more than one town.",
         "stripe": "https://buy.stripe.com/eVq8wP9ERc0m1uh3NscMM0c",
         "pay_options": [
-          {"label": "Pay half now", "detail": "$499 today, $498 when your site goes live", "href": "https://buy.stripe.com/6oU3cv9ER0hE2yl3NscMM0f"},
-          {"label": "Start with $200", "detail": "$200 today, then $159.40 a month for 5 months", "href": "/payment-plan/#plan-form"}
+          {
+            "label": "Pay half now",
+            "detail": "$499 today, $498 when your site goes live",
+            "href": "https://buy.stripe.com/6oU3cv9ER0hE2yl3NscMM0f"
+          },
+          {
+            "label": "Start with $200",
+            "detail": "$200 today, then $159.40 a month for 5 months",
+            "href": "/payment-plan/#plan-form"
+          }
         ],
         "pay_note": "No interest and no credit check on either plan. On the monthly plan your card is charged once a month and stops by itself after the last payment; the site stays on our hosting, included at no extra charge, until it is paid off, then it is yours outright. At checkout you can also pick Klarna, which lets you pay Klarna over time while the package is paid in full.",
         "features": [
@@ -98,8 +114,16 @@
         "summary": "For a business that wants to cover its whole service area, town by town.",
         "stripe": "https://buy.stripe.com/bJe4gz2cpfcy0qdbfUcMM0d",
         "pay_options": [
-          {"label": "Pay half now", "detail": "$999 today, $998 when your site goes live", "href": "https://buy.stripe.com/4gMaEX8ANd4q0qd6ZEcMM0e"},
-          {"label": "Start with $200", "detail": "$200 today, then $359.40 a month for 5 months", "href": "/payment-plan/#plan-form"}
+          {
+            "label": "Pay half now",
+            "detail": "$999 today, $998 when your site goes live",
+            "href": "https://buy.stripe.com/4gMaEX8ANd4q0qd6ZEcMM0e"
+          },
+          {
+            "label": "Start with $200",
+            "detail": "$200 today, then $359.40 a month for 5 months",
+            "href": "/payment-plan/#plan-form"
+          }
         ],
         "pay_note": "No interest and no credit check on either plan. On the monthly plan your card is charged once a month and stops by itself after the last payment; the site stays on our hosting, included at no extra charge, until it is paid off, then it is yours outright. At checkout you can also pick Klarna, which lets you pay Klarna over time while the package is paid in full.",
         "features": [
@@ -362,6 +386,15 @@
       "summary": "Calm, private-practice websites that help the right clients find you, with contact forms that do not ask for health details.",
       "card_image": "demo-images/insurance/4.jpg",
       "card_alt": "Bright, quiet office with desks and tall windows"
+    },
+    {
+      "slug": "logo-design",
+      "url": "/logo-design/",
+      "name": "Logo Design for Small Business",
+      "short": "Logo Design",
+      "summary": "Just need a logo? It is $149, one time, with no website to buy. Two are $249 and three are $349. You see a free preview before you pay anything.",
+      "card_image": "images/body/logo-finished-files.jpg",
+      "card_alt": "A sample tree service logo in full color, light, black and white versions"
     }
   ],
   "guides": [
