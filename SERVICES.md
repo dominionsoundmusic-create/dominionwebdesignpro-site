@@ -30,6 +30,7 @@ Written before the pages, from keywords/Web-Design-Keywords.xlsx (Ubersuggest, U
 | roofing | /roofing-contractor-website-design/ | roofing contractor website design | 50 | 35 | new |
 | law | /web-design-for-law-firms/ | web design for law firms | 2,900 | 42 | new |
 | therapists | /web-design-for-therapists/ | web design for therapists | 590 | 32 | new (/medical-website-design/ 301s here) |
+| logo | /logo-design/ | logo design cost | 590 | 10 | new Jan 2 2027; logo design for small business (320, SD 42) is the second target |
 
 ## Guides
 

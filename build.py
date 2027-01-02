@@ -584,6 +584,7 @@ class Builder:
         L += ["## Prices (one time)", ""]
         for pl in site["pricing"]["plans"]:
             L.append(f"- {pl['name']}, {pl['price']}: {pl['summary']}")
+        L.append("- Logo only, $149: one free marked preview, two rounds of changes and all the finished files. No website needed.")
         L += ["- Free demo: see a sample website built for your business before paying anything.", ""]
         def sect(title, items):
             out = [f"## {title}", ""]
