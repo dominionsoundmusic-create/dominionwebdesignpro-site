@@ -40,6 +40,11 @@ h1 span{color:var(--blue)}
 @media(max-width:900px){.svcgrid{grid-template-columns:1fr 1fr}}
 fieldset{border:0;padding:0;margin:0 0 14px}
 legend{font-size:.76em;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:6px;padding:0}
+.sws{display:flex;flex-wrap:wrap;gap:10px}
+.sw{display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:8px 15px 8px 9px;border-radius:999px;border:2px solid #6B7280;background:var(--dark);color:#fff;font:inherit;font-weight:700;font-size:.95em;cursor:pointer}
+.sw i{width:28px;height:28px;border-radius:50%;border:2px solid #fff;flex:none}
+.sw[aria-pressed="true"]{border-color:var(--gold);background:var(--gold);color:#111827}
+.sw:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .field{margin-bottom:14px}
 label{display:block;font-size:.76em;font-weight:700;letter-spacing:.07em;text-transform:uppercase;
   color:var(--muted);margin-bottom:6px}
@@ -206,11 +211,47 @@ footer{border-top:1px solid var(--dark3);color:var(--muted);text-align:center;pa
         <input id="services" name="services" type="text" maxlength="200" placeholder="AC repair, heating repair, new AC installs">
         <p class="hint">Separate them with commas. Leave it blank and we will use the usual ones for your trade.</p>
       </div>
-      <div class="field">
-        <label for="links">Your Facebook page or current website <span class="opt">(optional)</span></label>
-        <input id="links" name="links" type="text" maxlength="300" placeholder="facebook.com/yourbusiness">
-        <p class="hint">This helps us use your real photos and details instead of stand-ins.</p>
-      </div>
+      <fieldset class="places">
+        <legend>Where can we see your business online? <span class="opt">(optional)</span></legend>
+        <p class="hint" style="margin:0 0 12px">Fill in any you have and skip the rest. We look there for your logo, your colors and your real photos.</p>
+        <div class="row">
+          <div class="field">
+            <label for="facebook">Facebook</label>
+            <input id="facebook" name="facebook" type="text" maxlength="300" placeholder="facebook.com/yourbusiness" autocapitalize="none">
+          </div>
+          <div class="field">
+            <label for="instagram">Instagram</label>
+            <input id="instagram" name="instagram" type="text" maxlength="300" placeholder="@yourbusiness" autocapitalize="none">
+          </div>
+          <div class="field">
+            <label for="tiktok">TikTok</label>
+            <input id="tiktok" name="tiktok" type="text" maxlength="300" placeholder="@yourbusiness" autocapitalize="none">
+          </div>
+          <div class="field">
+            <label for="youtube">YouTube</label>
+            <input id="youtube" name="youtube" type="text" maxlength="300" placeholder="youtube.com/@yourbusiness" autocapitalize="none">
+          </div>
+          <div class="field">
+            <label for="google">Google listing</label>
+            <input id="google" name="google_listing" type="text" maxlength="300" placeholder="Your business name on Google Maps" autocapitalize="none">
+          </div>
+          <div class="field">
+            <label for="links">Current website</label>
+            <input id="links" name="links" type="text" maxlength="300" placeholder="yourbusiness.com" autocapitalize="none">
+          </div>
+        </div>
+        <div class="field">
+          <label for="other_page">Anywhere else</label>
+          <input id="other_page" name="other_page" type="text" maxlength="300" placeholder="Nextdoor, Yelp, Etsy, LinkedIn..." autocapitalize="none">
+        </div>
+      </fieldset>
+      <fieldset class="colors">
+        <legend>What colors do you want on your website? <span class="opt">(optional)</span></legend>
+        <p class="hint" style="margin:0 0 12px">Have a logo? Tap its colors, main color first. No logo yet? Tap your favorite colors, or the ones you would like to see on your website. You can change them later.</p>
+        <div class="sws"><button type="button" class="sw" data-color="Red" aria-pressed="false"><i style="background:#C62828"></i>Red</button><button type="button" class="sw" data-color="Maroon" aria-pressed="false"><i style="background:#6D1A2B"></i>Maroon</button><button type="button" class="sw" data-color="Orange" aria-pressed="false"><i style="background:#E8711A"></i>Orange</button><button type="button" class="sw" data-color="Gold" aria-pressed="false"><i style="background:#D4A017"></i>Gold</button><button type="button" class="sw" data-color="Yellow" aria-pressed="false"><i style="background:#F7D117"></i>Yellow</button><button type="button" class="sw" data-color="Green" aria-pressed="false"><i style="background:#2E7D32"></i>Green</button><button type="button" class="sw" data-color="Teal" aria-pressed="false"><i style="background:#0F8B8D"></i>Teal</button><button type="button" class="sw" data-color="Light blue" aria-pressed="false"><i style="background:#5BB5E8"></i>Light blue</button><button type="button" class="sw" data-color="Blue" aria-pressed="false"><i style="background:#1E5BD8"></i>Blue</button><button type="button" class="sw" data-color="Navy" aria-pressed="false"><i style="background:#14284F"></i>Navy</button><button type="button" class="sw" data-color="Purple" aria-pressed="false"><i style="background:#6A2FA0"></i>Purple</button><button type="button" class="sw" data-color="Pink" aria-pressed="false"><i style="background:#E5488B"></i>Pink</button><button type="button" class="sw" data-color="Brown" aria-pressed="false"><i style="background:#6B4226"></i>Brown</button><button type="button" class="sw" data-color="Gray" aria-pressed="false"><i style="background:#7A8088"></i>Gray</button><button type="button" class="sw" data-color="Black" aria-pressed="false"><i style="background:#000000"></i>Black</button><button type="button" class="sw" data-color="White" aria-pressed="false"><i style="background:#FFFFFF"></i>White</button></div>
+        <label for="colors" style="margin-top:14px">Or tell us in your own words</label>
+        <input id="colors" name="colors" type="text" maxlength="200" placeholder="Dark green and gold, like our truck">
+      </fieldset>
       <fieldset class="uploads">
         <legend>Your photos <span class="opt">(optional)</span></legend>
         <p class="hint" style="margin:0 0 12px">Your own photos make the sample look like your business. Pictures straight from your phone are fine; we shrink them for you. Please send only photos you took or have permission to use.</p>
@@ -270,6 +311,25 @@ footer{border-top:1px solid var(--dark3);color:var(--muted);text-align:center;pa
   "use strict";
   var form = document.getElementById("demoForm");
   if (!form) return;
+
+  /* Color buttons: each tap adds or removes that color in the "colors" box, in the order tapped. */
+  var colorBox = document.getElementById("colors");
+  var sws = [].slice.call(document.querySelectorAll(".sw"));
+  function colorList() { return colorBox.value.split(",").map(function (c) { return c.trim(); }).filter(Boolean); }
+  function paintSws() {
+    var have = colorList().map(function (c) { return c.toLowerCase(); });
+    sws.forEach(function (b) { b.setAttribute("aria-pressed", have.indexOf(b.getAttribute("data-color").toLowerCase()) > -1 ? "true" : "false"); });
+  }
+  sws.forEach(function (b) {
+    b.addEventListener("click", function () {
+      var c = b.getAttribute("data-color"), list = colorList();
+      var at = list.map(function (x) { return x.toLowerCase(); }).indexOf(c.toLowerCase());
+      if (at > -1) list.splice(at, 1); else list.push(c);
+      colorBox.value = list.join(", ");
+      paintSws();
+    });
+  });
+  colorBox.addEventListener("input", paintSws);
 
   /* ---- Photo uploads ----
      Netlify Forms takes one file per field and limits the size of one submission,
