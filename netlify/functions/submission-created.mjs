@@ -32,6 +32,7 @@ const FORM_LABELS = {
   "premium-demo": "Free sample website request",
   "payment-plan": "Payment plan sign-up",
   "logo-preview": "Free logo preview request",
+  "logo-custom": "Custom logo order request",
   "free-ac-guide": "Free AC guide download",
   "austin-free-ac-guide": "Free AC guide download",
   "houston-hail-checklist": "Hail checklist download",
@@ -83,7 +84,8 @@ export function buildLead(payload) {
   if (formName === "logo-preview") {
     const biz = pick(data, ["business"]);
     const colors = pick(data, ["colors"]);
-    note = [biz && `Logo should read: ${biz}`, colors && `colors: ${colors}`, note].filter(Boolean).join(", ");
+    const qty = pick(data, ["quantity"]);
+    note = [qty, biz && `Logo should read: ${biz}`, colors && `colors: ${colors}`, note].filter(Boolean).join(", ");
   }
   if (formName === "client-intake") {
     const pkg = pick(data, ["Package"]);

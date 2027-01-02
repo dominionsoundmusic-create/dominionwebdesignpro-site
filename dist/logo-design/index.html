@@ -2955,18 +2955,18 @@ body:has(.santa-lane:not([hidden])) .hero__inner{padding-top:clamp(28px,2.6vw,38
     },
     {
      "@type": "Question",
-     "name": "Do I have to buy a website to get a logo?",
+     "name": "Is it cheaper if I need two or three logos?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. The $149 price is for a logo only. If you are also thinking about a website, every one of our website packages already includes a logo if you do not have one."
+      "text": "Yes. Two logos are $249, which saves you $49. Three are $349, which saves you $98. They can be for different businesses. If you need more than three, or something bigger than a logo, use the custom order form."
      }
     },
     {
      "@type": "Question",
-     "name": "What if I buy the logo now and want a website later?",
+     "name": "Do I have to buy a website to get a logo?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "We take the $149 you paid for the logo off the price of your website package. Just tell Maurice you bought the logo first."
+      "text": "No. The $149 price is for a logo only. If you are also thinking about a website, every one of our website packages already includes a logo if you do not have one. Buy the logo now and a website later, and we take the $149 you paid off the website."
      }
     },
     {
@@ -3104,27 +3104,76 @@ body:has(.santa-lane:not([hidden])) .hero__inner{padding-top:clamp(28px,2.6vw,38
 </ol></nav>
 <div class="page-content" data-content="service">
 <style>@media(min-width:861px){.split--even{grid-template-columns:1fr 1fr!important}}</style>
-<section class="prose">
+<section class="prose" id="logo-video">
   <div class="split split--even">
     <div>
-      <h2>What our logo design costs</h2>
-      <p>The logo design cost here is <strong>$149, one time</strong>. That is the price for a logo only, with no website and no monthly fee.</p>
-      <p>You see an idea before you pay anything. We send a preview with our name marked across it. If you like where it is going, you pay $75 and we make your changes. When it is right, you pay the other $74 and get all the finished files.</p>
-      <ul class="facts">
-        <li><strong>Free</strong>One marked preview of your logo</li>
-        <li><strong>$75</strong>To go ahead, with two rounds of changes</li>
-        <li><strong>$74</strong>When you are happy, and the files are yours</li>
+      <h2>See how it works in 50 seconds</h2>
+      <p>You tell us about the business. We send you a free preview. You decide if you want it. That is the whole thing.</p>
+      <ul class="checks">
+        <li><strong>No website to buy.</strong> A logo is all you need to order.</li>
+        <li><strong>Nothing to pay up front.</strong> You look first.</li>
+        <li><strong>Every file you will need,</strong> for a truck, a sign, a shirt or a Facebook page.</li>
       </ul>
       <p class="btn-row"><a class="btn btn--blue" href="#logo-form">Get my free logo preview</a></p>
     </div>
+    <figure class="welcome-vid" style="margin:0">
+      <button type="button" class="wv-play" aria-label="Play the logo design video">
+        <img src="/media/logo-design-poster.jpg" alt="Just need a logo? $149, see it free first. Two sample logos for Pine Hollow Tree Service" width="1280" height="720" loading="lazy" decoding="async">
+        <span class="wv-icon" aria-hidden="true"></span>
+      </button>
+      <figcaption>A logo for $149, from start to finish</figcaption>
+    </figure>
+  </div>
+</section>
+<script>(function(){var b=document.querySelector('.wv-play');if(!b)return;b.addEventListener('click',function(){var v=document.createElement('video');v.controls=true;v.autoplay=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='auto';v.width=1280;v.height=720;v.poster='/media/logo-design-poster.jpg';v.setAttribute('aria-label','Logo design video');var s=document.createElement('source');s.src='/media/logo-design.mp4';s.type='video/mp4';v.appendChild(s);var k=document.createElement('track');k.kind='captions';k.src='/media/logo-design.vtt';k.srclang='en';k.label='English';v.appendChild(k);b.parentNode.replaceChild(v,b);var p=v.play();if(p&&p.catch)p.catch(function(){})})})();</script>
+
+<section class="prose" id="prices">
+  <h2>What our logo design costs</h2>
+  <p>The logo design cost here is <strong>$149, one time</strong>, for a logo only. There is no monthly fee. Have more than one business? The price for each logo goes down.</p>
+  <div class="plans">
+    <article class="plan" aria-labelledby="l1">
+      <h3 class="plan__name" id="l1">1 logo</h3>
+      <p class="plan__price"><strong>$149</strong> <span>one time</span></p>
+      <p class="plan__summary">For one business that needs a logo and nothing else.</p>
+      <ul class="plan__list"><li>A free marked preview first</li><li>Two rounds of changes</li><li>Every finished file</li></ul>
+      <div class="plan__actions"><a class="btn btn--blue btn--block" href="#logo-form">Get my free preview</a>
+      <a class="btn btn--outline btn--block plan__pay" href="https://buy.stripe.com/cNi5kD4kx0hE8WJfwacMM0m" rel="noopener">Liked your preview? Pay $75<span>$74 more before we send the files</span></a></div>
+    </article>
+    <article class="plan plan--popular" aria-labelledby="l2">
+      <h3 class="plan__name" id="l2">2 logos <span class="plan__flag">Save $49</span></h3>
+      <p class="plan__price"><strong>$249</strong> <span>one time</span></p>
+      <p class="plan__summary">For two businesses, or a business and a second brand.</p>
+      <ul class="plan__list"><li>A free marked preview of each</li><li>Two rounds of changes on each</li><li>Every finished file for both</li></ul>
+      <div class="plan__actions"><a class="btn btn--gold btn--block" href="#logo-form">Get my free previews</a>
+      <a class="btn btn--outline btn--block plan__pay" href="https://buy.stripe.com/8x23cv5oB4xU4Gt0BgcMM0o" rel="noopener">Liked your previews? Pay $125<span>$124 more before we send the files</span></a></div>
+    </article>
+    <article class="plan" aria-labelledby="l3">
+      <h3 class="plan__name" id="l3">3 logos <span class="plan__flag">Save $98</span></h3>
+      <p class="plan__price"><strong>$349</strong> <span>one time</span></p>
+      <p class="plan__summary">For the owner with a few things going at once.</p>
+      <ul class="plan__list"><li>A free marked preview of each</li><li>Two rounds of changes on each</li><li>Every finished file for all three</li></ul>
+      <div class="plan__actions"><a class="btn btn--blue btn--block" href="#logo-form">Get my free previews</a>
+      <a class="btn btn--outline btn--block plan__pay" href="https://buy.stripe.com/aFaaEX3gt7K60qd83IcMM0q" rel="noopener">Liked your previews? Pay $175<span>$174 more before we send the files</span></a></div>
+    </article>
+  </div>
+  <p class="plans__note">Need more than three, a mascot, or an old logo cleaned up? <a href="#custom">Ask for a custom price</a>.</p>
+</section>
+
+<section class="prose">
+  <div class="split split--even">
+    <div>
+      <h2>What the free preview looks like</h2>
+      <p>You see a real idea for your business before you pay anything. It comes with our name marked across it, like this one.</p>
+      <p>If you like where it is going, pay the first half and we make your changes. When it is right, pay the rest and we send the finished files with no marks on them.</p>
+      <p class="small">Pine Hollow Tree Service is a made-up business we use to show how this works.</p>
+    </div>
     <figure class="fig"><picture><source type="image/webp" srcset="/images/w/images-body-logo-free-preview-sample-480.webp 480w, /images/w/images-body-logo-free-preview-sample-800.webp 800w, /images/w/images-body-logo-free-preview-sample-1200.webp 1200w" sizes="(max-width: 900px) 100vw, 900px"><img src="/images/body/logo-free-preview-sample.jpg" alt="Sample free logo preview for Pine Hollow Tree Service with the words Sample, Dominion Web Design Pro printed across it" width="1200" height="800" loading="lazy" decoding="async"></picture></figure>
   </div>
-  <p class="small">Pine Hollow Tree Service is a made-up business we use to show how this works.</p>
 </section>
 
 <section class="band band--tint band--blue" id="included">
   <div class="wide">
-    <h2>What you get for $149</h2>
+    <h2>What you get with every logo</h2>
     <div class="grid-3">
       <div class="panel">
         <h3>A logo drawn for you</h3>
@@ -3164,8 +3213,8 @@ body:has(.santa-lane:not([hidden])) .hero__inner{padding-top:clamp(28px,2.6vw,38
   <ol class="steps">
     <li><strong>Tell us about the business</strong>Fill in the short form below. The name, what you do and any colors you like are enough to start.</li>
     <li><strong>Look at your free preview</strong>We email you one idea with our name marked across it. If you do not like it, you owe nothing.</li>
-    <li><strong>Pay half and ask for changes</strong>Pay $75, then tell us what to fix. You get two rounds of changes.</li>
-    <li><strong>Pay the rest and get your files</strong>Pay the last $74 and we send every finished file, with no marks on them.</li>
+    <li><strong>Pay half and ask for changes</strong>That is $75 for one logo. Then tell us what to fix. You get two rounds of changes.</li>
+    <li><strong>Pay the rest and get your files</strong>That is $74 for one logo. We send every finished file, with no marks on them.</li>
   </ol>
 </section>
 
@@ -3181,8 +3230,15 @@ body:has(.santa-lane:not([hidden])) .hero__inner{padding-top:clamp(28px,2.6vw,38
     <label>Phone (optional) <input name="phone" type="tel" autocomplete="tel"></label>
     <label>What does the business do? <input name="service" required></label>
     <label>Town and state <input name="city"></label>
+    <label>How many logos?
+      <select name="quantity" required>
+        <option value="1 logo, $149">1 logo, $149</option>
+        <option value="2 logos, $249">2 logos, $249</option>
+        <option value="3 logos, $349">3 logos, $349</option>
+      </select>
+    </label>
     <label class="full">Colors you like, or colors to stay away from <input name="colors"></label>
-    <label class="full">Anything else? (a slogan, a picture you have in mind, links to logos you like) <textarea name="message" rows="3"></textarea></label>
+    <label class="full">Anything else? (the names of your other businesses, a slogan, a picture you have in mind) <textarea name="message" rows="3"></textarea></label>
     <div class="full"><button type="submit" class="btn btn--blue">Send me a free preview</button></div>
   </form>
   <p class="small">What you send is used only to make your logo and reply to you, and is never sold. See the <a href="/privacy-policy.html">privacy policy</a> and the <a href="/terms.html#logos">logo terms</a>.</p>
@@ -3206,6 +3262,31 @@ body:has(.santa-lane:not([hidden])) .hero__inner{padding-top:clamp(28px,2.6vw,38
     </div>
     <p>If you need a full brand plan with research and several designers in the room, hire an agency. If you need a clean logo for a truck, a sign and a Facebook page, you should not have to pay agency prices for it.</p>
   </div>
+</section>
+
+<section class="prose" id="custom" aria-labelledby="custom-h">
+  <h2 id="custom-h">Need something custom? Ask for a price</h2>
+  <p>Use this form if you need more than three logos, a mascot, an old logo cleaned up or redrawn, or a matching set of business cards, flyers and social media pictures. Maurice will email you a price before any work starts.</p>
+  <form class="lead-form" name="logo-custom" method="POST" action="/logo-design/thanks-custom/" data-netlify="true" netlify-honeypot="company_url">
+    <input type="hidden" name="form-name" value="logo-custom">
+    <p class="hp"><label>Leave blank <input name="company_url"></label></p>
+    <label>Your name <input name="name" required autocomplete="name"></label>
+    <label>Business name <input name="business" autocomplete="organization"></label>
+    <label>Email <input name="email" type="email" required autocomplete="email"></label>
+    <label>Phone (optional) <input name="phone" type="tel" autocomplete="tel"></label>
+    <label class="full">What do you need?
+      <select name="need" required>
+        <option value="More than three logos">More than three logos</option>
+        <option value="A mascot or character">A mascot or character</option>
+        <option value="An old logo cleaned up or redrawn">An old logo cleaned up or redrawn</option>
+        <option value="A matching set: cards, flyers, social pictures">A matching set: cards, flyers, social pictures</option>
+        <option value="Something else">Something else</option>
+      </select>
+    </label>
+    <label class="full">Tell us about it, and when you need it <textarea name="message" rows="4" required></textarea></label>
+    <div class="full"><button type="submit" class="btn btn--blue">Ask for a custom price</button></div>
+  </form>
+  <p class="small">What you send is used only to price your order and reply to you, and is never sold. See the <a href="/privacy-policy.html">privacy policy</a>.</p>
 </section>
 
 <section class="prose">
@@ -3249,12 +3330,12 @@ body:has(.santa-lane:not([hidden])) .hero__inner{padding-top:clamp(28px,2.6vw,38
         <div class="faq__a"><p>Ours is $149, one time. You see a marked preview free, pay $75 when you want to go ahead, and pay the other $74 when the logo is right. Elsewhere, prices run from free logo makers to thousands of dollars at an agency.</p></div>
       </details>
       <details class="faq__item">
-        <summary><h3>Do I have to buy a website to get a logo?</h3></summary>
-        <div class="faq__a"><p>No. The $149 price is for a logo only. If you are also thinking about a website, every one of our <a href="/pricing/">website packages</a> already includes a logo if you do not have one.</p></div>
+        <summary><h3>Is it cheaper if I need two or three logos?</h3></summary>
+        <div class="faq__a"><p>Yes. Two logos are $249, which saves you $49. Three are $349, which saves you $98. They can be for different businesses. If you need more than three, or something bigger than a logo, use the <a href="#custom">custom order form</a>.</p></div>
       </details>
       <details class="faq__item">
-        <summary><h3>What if I buy the logo now and want a website later?</h3></summary>
-        <div class="faq__a"><p>We take the $149 you paid for the logo off the price of your website package. Just tell Maurice you bought the logo first.</p></div>
+        <summary><h3>Do I have to buy a website to get a logo?</h3></summary>
+        <div class="faq__a"><p>No. The $149 price is for a logo only. If you are also thinking about a website, every one of our <a href="/pricing/">website packages</a> already includes a logo if you do not have one. Buy the logo now and a website later, and we take the $149 you paid off the website.</p></div>
       </details>
       <details class="faq__item">
         <summary><h3>What size should a logo be?</h3></summary>
